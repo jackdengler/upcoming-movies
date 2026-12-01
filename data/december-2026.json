@@ -1,6 +1,6 @@
 {
   "month": "December 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -12,7 +12,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Action / Thriller / Science Fiction",
-      "cast": "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin",
+      "cast": "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie",
       "notes": "Rise to survive.",
       "youtube_trailer_id": "uO4wsV7HEUY"
     },
@@ -103,7 +103,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Drama / Crime",
-      "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Philip Ettinger",
+      "cast": "Channing Tatum, Gemma Chan, Mason Reeves, Philip Ettinger",
       "notes": "Too young to understand. Too old to forget.",
       "youtube_trailer_id": "d7NLG3IfowQ"
     },
@@ -129,7 +129,7 @@
       "budget_usd": 150000000,
       "release_type": "limited",
       "genre": "Animation / Science Fiction / Crime / Mystery",
-      "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Matt Berry",
+      "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale",
       "notes": "The taller the skyscrapers, the longer the shadows.",
       "youtube_trailer_id": "oAmCTknTA6I"
     },
@@ -144,7 +144,7 @@
       "genre": "Drama / Comedy",
       "cast": "Marion Bailey, Paul Jesson, Kate O'Flynn, Alice Bailey Johnson",
       "notes": "",
-      "youtube_trailer_id": "-CDgxJgiQY4"
+      "youtube_trailer_id": "t-yPlxz2i3Y"
     },
     {
       "tmdb_id": 1045968,
@@ -180,7 +180,7 @@
       "studio": "Universal Pictures",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Action / Comedy / Fantasy",
+      "genre": "Action / Comedy",
       "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris",
       "notes": "...and to all a good fight.",
       "youtube_trailer_id": "FmM2giDwLAE"
@@ -215,12 +215,12 @@
       "tmdb_id": 1649403,
       "date": "2026-12-11",
       "title": "George Michael: The Faith Tour",
-      "director": "Andy Morahan, David Austin",
+      "director": "David Austin, Andrew Morahan",
       "studio": "Bleecker Street Media",
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Music",
-      "cast": "George Michael",
+      "cast": "George Michael, Deon Estus, Moyes Lucas, Carlos Rios",
       "notes": "Experience the iconic 1988 concert.",
       "youtube_trailer_id": "H_NwyHRY9yk"
     },
@@ -290,17 +290,17 @@
       "youtube_trailer_id": "ld465IU0NGY"
     },
     {
-      "tmdb_id": null,
+      "tmdb_id": 1832527,
       "date": "2026-12-13",
       "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
-      "director": "—",
+      "director": "Rohan Blair-Mangat",
       "studio": "Trafalgar Releasing",
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Music",
-      "cast": "Raye",
+      "cast": "RAYE, Amma, Absolutely",
       "notes": "",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "6zxGjST6JyI"
     },
     {
       "tmdb_id": 1003596,
@@ -378,7 +378,7 @@
       "genre": "History / Drama / Comedy",
       "cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman, Cooper Koch",
       "notes": "Save. Delete.",
-      "youtube_trailer_id": "ufeJbTNq-BI"
+      "youtube_trailer_id": "kHU6xA3l_Fw"
     },
     {
       "tmdb_id": 1437981,
@@ -427,9 +427,9 @@
       "studio": "Focus Features",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Horror / Fantasy",
+      "genre": "Horror",
       "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach",
-      "notes": "Devoureth all mankynde.",
+      "notes": "Every nightmare has a beginning.",
       "youtube_trailer_id": "CL1EFACsWag"
     },
     {

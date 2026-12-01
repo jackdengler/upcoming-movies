@@ -1,6 +1,6 @@
 {
   "month": "August 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -336,7 +336,7 @@
       "studio": "Sony Pictures Releasing",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Animation / Drama / Mystery / Adventure",
+      "genre": "Animation / Mystery / Adventure / Drama",
       "cast": "Lee Su-hyun, Kim Min-ju, Min Seung-woo, Nam Doh-hyeong",
       "notes": "A magical journey all stars with...",
       "youtube_trailer_id": "GTKu2mLpeS4"
@@ -488,7 +488,7 @@
       "tmdb_id": 1341138,
       "date": "2026-08-21",
       "title": "Spa Weekend",
-      "director": "Scott Moore, Jon Lucas",
+      "director": "Jon Lucas, Scott Moore",
       "studio": "Black Bear",
       "budget_usd": 20000000,
       "release_type": "wide",
@@ -612,7 +612,7 @@
       "genre": "Horror / Comedy / Fantasy",
       "cast": "Keegan-Michael Key, Delaney Quinn, Tristan Borders, Madison Skyy Polan",
       "notes": "It's Buddy!",
-      "youtube_trailer_id": "GhiK5mB87Dg"
+      "youtube_trailer_id": "pHPx4LzCna0"
     },
     {
       "tmdb_id": 1375646,

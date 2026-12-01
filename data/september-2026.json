@@ -1,6 +1,6 @@
 {
   "month": "September 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -710,10 +710,10 @@
       "date": "2026-09-25",
       "title": "Forgotten Island",
       "director": "Januel Mercado, Joel Crawford",
-      "studio": "DreamWorks",
+      "studio": "Universal Pictures",
       "budget_usd": 80000000,
       "release_type": "wide",
-      "genre": "Animation / Adventure / Fantasy / Comedy / Family",
+      "genre": "Animation / Fantasy / Adventure",
       "cast": "H.E.R., Liza Soberano, Dave Franco, Jenny Slate",
       "notes": "No memory left behind.",
       "youtube_trailer_id": "PhgY8cOJiQA"
@@ -844,7 +844,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Drama / Comedy",
-      "cast": "Mimi Davila, Rutanya Alda, Max Rosen, Ikechukwu Ufomadu",
+      "cast": "Mimi Davila, Rutanya Alda, Max Rosen, Otmara Marrero",
       "notes": "",
       "youtube_trailer_id": "4YamxsIqeRI"
     },

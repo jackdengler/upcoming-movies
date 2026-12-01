@@ -1,6 +1,6 @@
 {
   "month": "October 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -50,7 +50,7 @@
       "studio": "Warner Bros.",
       "budget_usd": 180000000,
       "release_type": "wide",
-      "genre": "Comedy / Drama",
+      "genre": "Comedy / Drama / Science Fiction",
       "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller",
       "notes": "A man. A plan. A meltdown.",
       "youtube_trailer_id": "job8V254NAE"
@@ -196,7 +196,7 @@
       "genre": "Drama / Thriller",
       "cast": "Johnny Flynn, John C. Reilly, Kristine Kujath Thorp, Gustav Lindh",
       "notes": "Redemption is coming.",
-      "youtube_trailer_id": "xbQjXVk9Sps"
+      "youtube_trailer_id": "DESF6YghBuA"
     },
     {
       "tmdb_id": 1792919,
@@ -293,7 +293,7 @@
       "tmdb_id": 1308980,
       "date": "2026-10-09",
       "title": "Falling",
-      "director": "Colin Krisel, James Krisel",
+      "director": "James Krisel, Colin Krisel",
       "studio": "Brainstorm Media",
       "budget_usd": null,
       "release_type": "limited",
@@ -454,7 +454,7 @@
       "budget_usd": 30000000,
       "release_type": "wide",
       "genre": "Drama / Thriller",
-      "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Betty Gilpin",
+      "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Wunmi Mosaku",
       "notes": "We're way past making friends.",
       "youtube_trailer_id": "R8ANzYpaZaY"
     },
@@ -674,7 +674,7 @@
       "studio": "Paramount Pictures",
       "budget_usd": 82000000,
       "release_type": "wide",
-      "genre": "Action / Comedy / Fantasy",
+      "genre": "Action / Fantasy",
       "cast": "Andrew Koji, Noah Centineo, Callina Liang, David Dastmalchian",
       "notes": "Ready. Set. Fight.",
       "youtube_trailer_id": "U6sbm1OaJb8"
@@ -729,7 +729,7 @@
       "genre": "Thriller",
       "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz",
       "notes": "Hold your breath.",
-      "youtube_trailer_id": "Dw-5ZGapGTQ"
+      "youtube_trailer_id": "1dyCLoB0-nA"
     },
     {
       "tmdb_id": 1765072,
@@ -986,7 +986,7 @@
       "studio": "—",
       "budget_usd": 100000000,
       "release_type": "wide",
-      "genre": "Animation / Adventure / Drama / Fantasy",
+      "genre": "Animation / Adventure / Fantasy",
       "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali",
       "notes": "How far would you go for those you love?",
       "youtube_trailer_id": "bJQGtSeLPII"
@@ -1194,7 +1194,7 @@
       "studio": "Netflix",
       "budget_usd": 30000000,
       "release_type": "limited",
-      "genre": "History / Drama / War",
+      "genre": "War / Drama",
       "cast": "Nicholas Galitzine, Bill Skarsgård, Ray Nicholson, Tom Francis",
       "notes": "Trained for glory, called to war.",
       "youtube_trailer_id": "F6YDzPfjH4I"

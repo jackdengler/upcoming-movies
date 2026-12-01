@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -117,7 +117,7 @@
       "release_type": "limited",
       "genre": "Comedy / Drama",
       "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva",
-      "notes": "",
+      "notes": "Let it move you.",
       "youtube_trailer_id": "guKEdb_iRXw"
     },
     {
@@ -134,16 +134,16 @@
       "youtube_trailer_id": "Pu0pH5BuCPM"
     },
     {
-      "tmdb_id": 1836759,
+      "tmdb_id": null,
       "date": "2026-11-06",
       "title": "Heated Rivalry",
-      "director": "Jacob Tierney",
+      "director": "—",
       "studio": "Regal Cinemas",
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Drama / &middot; / Romance / &middot; / Sport",
-      "cast": "Hudson Williams, Connor Storrie, Christina Chang, Ksenia Daniela Kharlamova",
-      "notes": "Melting your icy heart",
+      "cast": "Hudson Williams, Connor Storrie, François Arnaud, Callan Potter",
+      "notes": "",
       "youtube_trailer_id": null
     },
     {
@@ -230,7 +230,7 @@
       "title": "Wild Horse Nine",
       "director": "Martin McDonagh",
       "studio": "Searchlight Pictures",
-      "budget_usd": 13000000,
+      "budget_usd": 15000000,
       "release_type": "wide",
       "genre": "Comedy / Crime / Thriller",
       "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo",
@@ -297,7 +297,7 @@
       "studio": "Paramount Pictures International",
       "budget_usd": 38000000,
       "release_type": "wide",
-      "genre": "Fantasy / Drama / Horror",
+      "genre": "Fantasy / Comedy",
       "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen",
       "notes": "Before he was Scrooge, he was…",
       "youtube_trailer_id": "D-n-lqKVr78"
@@ -388,7 +388,7 @@
       "studio": "—",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Biography / &middot; / Documentary / &middot; / Drama",
+      "genre": "Documentary",
       "cast": "Gabi Asfour, Angela Donhauser, Adi Gil, Kai Kühne",
       "notes": "",
       "youtube_trailer_id": "JKK7RIlRJ8o"
@@ -545,7 +545,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Drama / Crime",
-      "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Philip Ettinger",
+      "cast": "Channing Tatum, Gemma Chan, Mason Reeves, Philip Ettinger",
       "notes": "Too young to understand. Too old to forget.",
       "youtube_trailer_id": "d7NLG3IfowQ"
     },
@@ -573,7 +573,7 @@
       "genre": "Crime / Drama / Thriller",
       "cast": "Adam Driver, Miles Teller, Scarlett Johansson, Gavin Goudey",
       "notes": "All debts are paid in blood.",
-      "youtube_trailer_id": "MLwTyQOhBkw"
+      "youtube_trailer_id": "dUxQ3ltEEwU"
     },
     {
       "tmdb_id": 1300968,
@@ -581,10 +581,10 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "director": "Francis Lawrence",
       "studio": "Lionsgate",
-      "budget_usd": 185000000,
+      "budget_usd": 1,
       "release_type": "wide",
       "genre": "Science Fiction / Action / Adventure",
-      "cast": "Joseph Zada, Jesse Plemons, Ralph Fiennes, Glenn Close",
+      "cast": "Joseph Zada, Mckenna Grace, Jesse Plemons, Ralph Fiennes",
       "notes": "Welcome to the Second Quarter Quell.",
       "youtube_trailer_id": "Dr060OLTodE"
     },
@@ -596,10 +596,23 @@
       "studio": "Dark Sky Films",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Horror / Thriller / Fantasy",
-      "cast": "Bdoor Mohammad, Sarah Taibah, Jasem Alkharraz, Samira Al-Wahaibi",
+      "genre": "Horror / Thriller",
+      "cast": "Bdoor Mohammad, Sarah Taibah, Iman Tarik, Jasem Alkharraz",
       "notes": "Nothing is what it seems.",
-      "youtube_trailer_id": "JqvU-xl_rqk"
+      "youtube_trailer_id": "TEC7mhkKY90"
+    },
+    {
+      "tmdb_id": 1476614,
+      "date": "2026-11-25",
+      "title": "All of a Sudden",
+      "director": "Ryusuke Hamaguchi",
+      "studio": "Neon",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Drama",
+      "cast": "Virginie Efira, Tao Okamoto, Kyōzō Nagatsuka, Kodai Kurosaki",
+      "notes": "One night. Two strangers. A lifetime of questions.",
+      "youtube_trailer_id": "2AxtdPvDojA"
     },
     {
       "tmdb_id": 1088548,
@@ -620,9 +633,9 @@
       "title": "Hexed",
       "director": "Jason Hand, Fawn Veerasunthorn",
       "studio": "Walt Disney Studios Motion Pictures",
-      "budget_usd": null,
+      "budget_usd": 200000000,
       "release_type": "wide",
-      "genre": "Adventure / Animation / Family / Fantasy",
+      "genre": "Animation / Adventure / Fantasy / Family / Comedy",
       "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins",
       "notes": "Something is happening to Billie...",
       "youtube_trailer_id": "9ke5KSOUl-U"
@@ -635,9 +648,9 @@
       "studio": "Netflix",
       "budget_usd": 200000000,
       "release_type": "limited",
-      "genre": "Comedy / Drama / Thriller",
+      "genre": "Thriller / Crime",
       "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II",
-      "notes": "",
+      "notes": "Penniless, pitiless... principled.",
       "youtube_trailer_id": "fJH-wfSXnWg"
     },
     {
@@ -648,8 +661,8 @@
       "studio": "Trafalgar Releasing",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Music",
-      "cast": "Jeevan Braich, Kayna Montecillo, Jade Marvin, Olivia Ringrose",
+      "genre": "Music / Romance / Comedy",
+      "cast": "Jeevan Braich, Jade Marvin, Olivia Ringrose, Asher Forth",
       "notes": "Every dream has a destination",
       "youtube_trailer_id": "lV42yurkaGA"
     },
@@ -672,7 +685,7 @@
       "title": "Focker In-Law",
       "director": "John Hamburg",
       "studio": "Universal Pictures",
-      "budget_usd": null,
+      "budget_usd": 90000000,
       "release_type": "wide",
       "genre": "Comedy / Romance",
       "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo",

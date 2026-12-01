@@ -1,6 +1,6 @@
 {
   "month": "June 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -103,7 +103,7 @@
       "budget_usd": 200000000,
       "release_type": "wide",
       "genre": "Action / Fantasy / Science Fiction",
-      "cast": "Nicholas Galitzine, Camila Mendes, Alison Brie, James Purefoy",
+      "cast": "Nicholas Galitzine, Camila Mendes, Idris Elba, Jared Leto",
       "notes": "Legends aren't born, they're forged.",
       "youtube_trailer_id": "rJSmz-zhDxE"
     },
@@ -142,7 +142,7 @@
       "budget_usd": 30000000,
       "release_type": "wide",
       "genre": "Comedy",
-      "cast": "Marlon Wayans, Shawn Wayans, Anna Faris, Regina Hall",
+      "cast": "Anna Faris, Regina Hall, Marlon Wayans, Shawn Wayans",
       "notes": "Every line will be crossed.",
       "youtube_trailer_id": "cGgWAHXuTKc"
     },

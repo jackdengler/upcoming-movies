@@ -1,6 +1,6 @@
 {
   "month": "August 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -170,7 +170,7 @@
       "genre": "Drama / Romance / Adventure",
       "cast": "Ellie Bamber, Rupert Penry-Jones, Mehdi Dehbi, Rhona Mitra",
       "notes": "Love was their greatest rebellion.",
-      "youtube_trailer_id": "OJ9H4m9VY0Q"
+      "youtube_trailer_id": "n9VevDl5NjI"
     },
     {
       "tmdb_id": 1731343,
@@ -297,7 +297,7 @@
       "studio": "Black Bear",
       "budget_usd": 6000000,
       "release_type": "wide",
-      "genre": "Crime / Drama / Thriller",
+      "genre": "Drama / Crime",
       "cast": "Matthew McConaughey, Kurt Russell, Angelina LookingGlass, Cole Sprouse",
       "notes": "Ain’t no one all bad or all good.",
       "youtube_trailer_id": "GwSvAyaMGMo"
@@ -612,7 +612,7 @@
       "genre": "Horror / Comedy / Fantasy",
       "cast": "Keegan-Michael Key, Delaney Quinn, Tristan Borders, Madison Skyy Polan",
       "notes": "It's Buddy!",
-      "youtube_trailer_id": "pHPx4LzCna0"
+      "youtube_trailer_id": "bj7LulOkqUM"
     },
     {
       "tmdb_id": 1375646,
@@ -648,7 +648,7 @@
       "studio": "Kino Lorber",
       "budget_usd": 55000,
       "release_type": "limited",
-      "genre": "Comedy / Drama / Mystery",
+      "genre": "Drama / Mystery",
       "cast": "Jorrybell Agoto, Carmen Castellanos, Teroy Guzman, Carlos Siguion-Reyna",
       "notes": "Beneath the pristine fairways, something is rotting.",
       "youtube_trailer_id": "Mq-7rJqNJ4I"
@@ -716,7 +716,7 @@
       "genre": "Comedy / Horror",
       "cast": "Rose Williams, Tim McInnerny, Avani Gregg, Andy Nyman",
       "notes": "Eight legs, one bite, no chance.",
-      "youtube_trailer_id": "u69TJzLmCPo"
+      "youtube_trailer_id": null
     },
     {
       "tmdb_id": 1646142,
@@ -729,7 +729,7 @@
       "genre": "Horror",
       "cast": "Dane-randall bacon, Deena Bacon, Randall J. Bacon, Rayden Bacon",
       "notes": "",
-      "youtube_trailer_id": "bzWECQkLSXI"
+      "youtube_trailer_id": null
     },
     {
       "tmdb_id": 1537518,
@@ -741,7 +741,7 @@
       "release_type": "limited",
       "genre": "Documentary / Romance",
       "cast": "PK Mahanandia, Lotta von Schedvin, Chirag Lobo, Mina Dale",
-      "notes": "An impossible journey. An extraordinary love.",
+      "notes": "An impossible journey, an extraordinary love",
       "youtube_trailer_id": "biXpA5aJPug"
     },
     {

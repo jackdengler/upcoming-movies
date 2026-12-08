@@ -1,6 +1,6 @@
 {
   "month": "May 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -362,7 +362,7 @@
       "studio": "Amazon MGM Studios",
       "budget_usd": 14800000,
       "release_type": "wide",
-      "genre": "Drama / Thriller",
+      "genre": "Thriller / Drama",
       "cast": "Kara Young, Mallori Johnson, Vivica A. Fox, Sterling K. Brown",
       "notes": "Make your daddy dead. Real dead.",
       "youtube_trailer_id": "pgtdkuNFoKk"
@@ -403,7 +403,7 @@
       "release_type": "wide",
       "genre": "Horror / Thriller",
       "cast": "Michael Johnston, Inde Navarrette, Cooper Tomlinson, Megan Lawless",
-      "notes": "You only get one wish.",
+      "notes": "Be careful who you wish for…",
       "youtube_trailer_id": "gMC8kkwbIQQ"
     },
     {
@@ -521,7 +521,7 @@
       "genre": "Horror",
       "cast": "Dylan Taylor, Natasha Calis, Brett Geddes, Rachel Boyd",
       "notes": "Good boy. Bad girl.",
-      "youtube_trailer_id": "zRpIxQfJaGI"
+      "youtube_trailer_id": null
     },
     {
       "tmdb_id": 1228710,

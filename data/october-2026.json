@@ -1,6 +1,6 @@
 {
   "month": "October 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -25,7 +25,7 @@
       "budget_usd": 10000000,
       "release_type": "limited",
       "genre": "War / Drama",
-      "cast": "Boyd Holbrook, Hiam Abbass, Kenneth Branagh, Gheed",
+      "cast": "Boyd Holbrook, Hiam Abbass, Kenneth Branagh, Gheed Saleh",
       "notes": "",
       "youtube_trailer_id": "RBhp78Xt01w"
     },
@@ -170,7 +170,7 @@
       "genre": "Horror / Romance",
       "cast": "Nell Verlaque, Jason Isaacs, Kieron Moore, Paulina Chávez",
       "notes": "",
-      "youtube_trailer_id": "ZiseQc567b4"
+      "youtube_trailer_id": "yzZ-yWPFd_8"
     },
     {
       "tmdb_id": 1776482,
@@ -321,7 +321,7 @@
       "title": "Misty Green",
       "director": "Chris Rock",
       "studio": "A24",
-      "budget_usd": null,
+      "budget_usd": 5000000,
       "release_type": "limited",
       "genre": "Drama / Comedy",
       "cast": "Rosalind Eleazar, Adam Driver, Daniel Kaluuya, Anna Kendrick",
@@ -454,22 +454,9 @@
       "budget_usd": 30000000,
       "release_type": "wide",
       "genre": "Drama / Thriller",
-      "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Wunmi Mosaku",
+      "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Betty Gilpin",
       "notes": "We're way past making friends.",
       "youtube_trailer_id": "R8ANzYpaZaY"
-    },
-    {
-      "tmdb_id": 1630237,
-      "date": "2026-10-09",
-      "title": "Treasure Trekkers",
-      "director": "Kevin Munroe",
-      "studio": "N/A",
-      "budget_usd": null,
-      "release_type": "wide",
-      "genre": "Animation / Adventure / Family",
-      "cast": "Greg Cipes, Meredith Anne Bull, Alan Cumming, Jack McBrayer",
-      "notes": "Empathy is a superpower.",
-      "youtube_trailer_id": "aQAj4XsHGBE"
     },
     {
       "tmdb_id": 1742441,
@@ -505,7 +492,7 @@
       "studio": "Orion Pictures",
       "budget_usd": 10000000,
       "release_type": "wide",
-      "genre": "Drama / Action / Crime / Thriller",
+      "genre": "Drama / Crime / Thriller",
       "cast": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali",
       "notes": "To be a parent is to be at war.",
       "youtube_trailer_id": "uEcoV-ngH38"
@@ -662,7 +649,7 @@
       "budget_usd": 25000000,
       "release_type": "wide",
       "genre": "Drama / Romance",
-      "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane",
+      "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, George MacKay",
       "notes": "No one knows your heart like a sister.",
       "youtube_trailer_id": "OFLyW0lxFU0"
     },
@@ -969,7 +956,7 @@
       "tmdb_id": 1195803,
       "date": "2026-10-23",
       "title": "Wicker",
-      "director": "Alex Huston Fischer, Eleanor Wilson",
+      "director": "Eleanor Wilson, Alex Huston Fischer",
       "studio": "Black Bear",
       "budget_usd": 10000000,
       "release_type": "wide",
@@ -1132,7 +1119,7 @@
       "genre": "Drama",
       "cast": "Juliette Binoche, Tom Courtenay, Anna Calder-Marshall, Florence Hunt",
       "notes": "",
-      "youtube_trailer_id": "UVyH8QYENxI"
+      "youtube_trailer_id": "AyYaNvtC2i0"
     },
     {
       "tmdb_id": 1733243,
@@ -1221,7 +1208,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Documentary",
-      "cast": "—",
+      "cast": "Alex Odeh",
       "notes": "",
       "youtube_trailer_id": "NHt55w3k_TM"
     }

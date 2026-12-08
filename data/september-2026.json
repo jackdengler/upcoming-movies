@@ -1,6 +1,6 @@
 {
   "month": "September 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -76,7 +76,7 @@
       "studio": "Paramount Pictures",
       "budget_usd": 30000000,
       "release_type": "wide",
-      "genre": "Thriller / History / Crime",
+      "genre": "Crime / History / Thriller",
       "cast": "Yahya Abdul-Mateen II, Mark Wahlberg, Nicole Beharie, Josh Lucas",
       "notes": "The FBI couldn't crack it. So they called in the mob.",
       "youtube_trailer_id": "fvnyrBnUx4E"
@@ -144,7 +144,7 @@
       "genre": "Horror / Fantasy",
       "cast": "Malcolm McDowell, Mark Sheppard, Bonnie Aarons, Michael Berryman",
       "notes": "The bloodiest fairy tale.",
-      "youtube_trailer_id": "Yp4ZW6luyV4"
+      "youtube_trailer_id": null
     },
     {
       "tmdb_id": 1751884,
@@ -352,7 +352,7 @@
       "genre": "Romance / Fantasy / Comedy",
       "cast": "Sandra Bullock, Nicole Kidman, Dianne Wiest, Stockard Channing",
       "notes": "Everything you've witched for.",
-      "youtube_trailer_id": "Ho10_4IX1jE"
+      "youtube_trailer_id": "5T3wi3NXjnw"
     },
     {
       "tmdb_id": 1725104,
@@ -713,7 +713,7 @@
       "studio": "Universal Pictures",
       "budget_usd": 80000000,
       "release_type": "wide",
-      "genre": "Animation / Fantasy / Adventure",
+      "genre": "Animation / Fantasy / Adventure / Family / Comedy",
       "cast": "H.E.R., Liza Soberano, Dave Franco, Jenny Slate",
       "notes": "No memory left behind.",
       "youtube_trailer_id": "PhgY8cOJiQA"
@@ -869,7 +869,7 @@
       "studio": "Orion Pictures",
       "budget_usd": 10000000,
       "release_type": "limited",
-      "genre": "Drama / Action / Crime / Thriller",
+      "genre": "Drama / Crime / Thriller",
       "cast": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali",
       "notes": "To be a parent is to be at war.",
       "youtube_trailer_id": "uEcoV-ngH38"
@@ -890,10 +890,10 @@
     {
       "tmdb_id": 1755291,
       "date": "2026-09-30",
-      "title": "Naza",
+      "title": "NAZA",
       "director": "Yuval Abraham, Rachel Szor",
       "studio": "—",
-      "budget_usd": null,
+      "budget_usd": 750000,
       "release_type": "limited",
       "genre": "Documentary",
       "cast": "Yuval Abraham, Benjamin Netanyahu",

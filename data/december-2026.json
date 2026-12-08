@@ -1,8 +1,21 @@
 {
   "month": "December 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
+    {
+      "tmdb_id": 1301248,
+      "date": "2026-12-04",
+      "title": "2 Aile Arasinda",
+      "director": "Ozan Açıktan",
+      "studio": "N/A",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Comedy",
+      "cast": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
     {
       "tmdb_id": 1198746,
       "date": "2026-12-04",
@@ -11,7 +24,7 @@
       "studio": "Lionsgate Premiere",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Action / Thriller / Science Fiction",
+      "genre": "Science Fiction / Thriller",
       "cast": "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie",
       "notes": "Rise to survive.",
       "youtube_trailer_id": "uO4wsV7HEUY"
@@ -58,12 +71,12 @@
     {
       "tmdb_id": 1129104,
       "date": "2026-12-04",
-      "title": "Flavia de Luce: Girl Detective",
+      "title": "Flavia: Girl Detective",
       "director": "Bharat Nalluri",
       "studio": "Magenta Light Studios",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Family / Adventure / Mystery / Comedy",
+      "genre": "Adventure / Mystery / Family / Comedy",
       "cast": "Molly Belle Wright, Martin Freeman, Toby Jones, Jonathan Pryce",
       "notes": "A little genius goes a long way.",
       "youtube_trailer_id": "wFfvJtE4uBg"
@@ -82,17 +95,17 @@
       "youtube_trailer_id": "4oM1ITYOIE8"
     },
     {
-      "tmdb_id": 1736335,
+      "tmdb_id": 1596312,
       "date": "2026-12-04",
-      "title": "Gods Don't Give Gifts",
-      "director": "Zack London",
-      "studio": "—",
+      "title": "Jane Elliott Against the World",
+      "director": "Judd Ehrlich",
+      "studio": "Independent Films",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Science Fiction / Animation",
-      "cast": "Mark Lewis, Mike Majlak, Sam Dale, Sam Dale",
+      "genre": "Documentary",
+      "cast": "Jane Elliott, Oprah Winfrey, Peter Jennings, Ted Koppel",
       "notes": "",
-      "youtube_trailer_id": "1G5LArU7tmE"
+      "youtube_trailer_id": "54shEK14kfY"
     },
     {
       "tmdb_id": 1299329,
@@ -103,7 +116,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Drama / Crime",
-      "cast": "Channing Tatum, Gemma Chan, Mason Reeves, Philip Ettinger",
+      "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Philip Ettinger",
       "notes": "Too young to understand. Too old to forget.",
       "youtube_trailer_id": "d7NLG3IfowQ"
     },
@@ -116,7 +129,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Crime / Thriller / Drama",
-      "cast": "John Travolta, Robert Carlyle, Dermot Mulroney, Jefferson White",
+      "cast": "John Travolta, Dermot Mulroney, Mandy Patinkin, Jefferson White",
       "notes": "Betrayed by power. Fuelled by revenge.",
       "youtube_trailer_id": "8N9e-skJ3hw"
     },
@@ -168,7 +181,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Comedy / Drama",
-      "cast": "Natalie Portman, Jenna Ortega, Zach Galifianakis, Catherine Zeta-Jones",
+      "cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones, Da'Vine Joy Randolph",
       "notes": "Lie, cheat and deal.",
       "youtube_trailer_id": "2ZW9QDB_PHA"
     },
@@ -178,10 +191,10 @@
       "title": "Violent Night 2",
       "director": "Tommy Wirkola",
       "studio": "Universal Pictures",
-      "budget_usd": null,
+      "budget_usd": 25000000,
       "release_type": "wide",
       "genre": "Action / Comedy",
-      "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris",
+      "cast": "David Harbour, Jared Harris, Daniela Melchior, Kristen Bell",
       "notes": "...and to all a good fight.",
       "youtube_trailer_id": "FmM2giDwLAE"
     },
@@ -207,7 +220,7 @@
       "budget_usd": 5000000,
       "release_type": "limited",
       "genre": "Drama",
-      "cast": "Sophie Okonedo, David Oyelowo, India Ria Amarteifio, Ayo Edebiri",
+      "cast": "Sophie Okonedo, David Oyelowo, India Amarteifio, Ayo Edebiri",
       "notes": "",
       "youtube_trailer_id": "sJAqmdXaM8U"
     },
@@ -273,7 +286,7 @@
       "release_type": "limited",
       "genre": "Music / Comedy / Drama",
       "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan",
-      "notes": "There’s a method to the madness.",
+      "notes": "There's a method to the madness.",
       "youtube_trailer_id": "lF9n06SMDPU"
     },
     {
@@ -285,7 +298,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Drama",
-      "cast": "Mahshad Bahram, Hana Mana, Farzad Karen, Zohreh Pirnia",
+      "cast": "Mahshad Bahraminejad, Hana Mana, Farzad Karen, Zohreh Pirnia",
       "notes": "",
       "youtube_trailer_id": "ld465IU0NGY"
     },
@@ -308,7 +321,7 @@
       "title": "Avengers: Doomsday",
       "director": "Joe Russo, Anthony Russo",
       "studio": "Walt Disney Studios Motion Pictures",
-      "budget_usd": null,
+      "budget_usd": 350000000,
       "release_type": "wide",
       "genre": "Science Fiction / Action / Adventure",
       "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal",
@@ -340,6 +353,19 @@
       "cast": "Colas Quignard, Antonia Buresi, Mitia Capellier-Audat, Suzanne Gerin",
       "notes": "",
       "youtube_trailer_id": "5yY6V9MbEoE"
+    },
+    {
+      "tmdb_id": 1616135,
+      "date": "2026-12-18",
+      "title": "Tutu",
+      "director": "Sam Pollard",
+      "studio": "Freestyle Releasing",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Documentary",
+      "cast": "Desmond Tutu",
+      "notes": "A powerful portrait of Desmond Tutu, the rebel Archbishop who helped end apartheid",
+      "youtube_trailer_id": null
     },
     {
       "tmdb_id": 1675264,
@@ -427,7 +453,7 @@
       "studio": "Focus Features",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Horror",
+      "genre": "Horror / Drama",
       "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach",
       "notes": "Every nightmare has a beginning.",
       "youtube_trailer_id": "CL1EFACsWag"
@@ -442,7 +468,7 @@
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Natsuki Deguchi, Aju Makita, Fuuri Nanase, Rokka Okada",
-      "notes": "\"Keep your eyes on my back and you'll grow too.\"",
+      "notes": "Keep your eyes on my back and you'll grow too.",
       "youtube_trailer_id": "DeIUm7m_4q4"
     }
   ]

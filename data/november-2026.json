@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -79,7 +79,7 @@
       "genre": "Action / Horror / Thriller",
       "cast": "Lulu Wilson, Neil Patrick Harris, Kate Siegel, James Urbaniak",
       "notes": "",
-      "youtube_trailer_id": "aQrxHLuqJCk"
+      "youtube_trailer_id": "Fkqf-6S5V1Q"
     },
     {
       "tmdb_id": 1525810,
@@ -117,7 +117,7 @@
       "release_type": "limited",
       "genre": "Comedy / Drama",
       "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva",
-      "notes": "Let it move you.",
+      "notes": "Welcome to the family.",
       "youtube_trailer_id": "guKEdb_iRXw"
     },
     {
@@ -131,7 +131,7 @@
       "genre": "Science Fiction / Horror / Action",
       "cast": "Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka",
       "notes": "There is no third time. Everything ends here.",
-      "youtube_trailer_id": "Pu0pH5BuCPM"
+      "youtube_trailer_id": "XbWoyfA44qA"
     },
     {
       "tmdb_id": null,
@@ -176,7 +176,7 @@
       "tmdb_id": 1241052,
       "date": "2026-11-06",
       "title": "Mouse",
-      "director": "Alex Thompson, Kelly O'Sullivan",
+      "director": "Kelly O'Sullivan, Alex Thompson",
       "studio": "IFC Films",
       "budget_usd": 3000000,
       "release_type": "limited",
@@ -440,9 +440,9 @@
       "studio": "Amazon MGM Studios",
       "budget_usd": 75000000,
       "release_type": "limited",
-      "genre": "Drama / History / Comedy",
+      "genre": "Drama / Comedy",
       "cast": "Nicolas Cage, Christian Bale, Kathryn Hahn, Sienna Miller",
-      "notes": "",
+      "notes": "Football wouldn't be football without Madden.",
       "youtube_trailer_id": "xzh7HzLXXpk"
     },
     {
@@ -545,7 +545,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Drama / Crime",
-      "cast": "Channing Tatum, Gemma Chan, Mason Reeves, Philip Ettinger",
+      "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Philip Ettinger",
       "notes": "Too young to understand. Too old to forget.",
       "youtube_trailer_id": "d7NLG3IfowQ"
     },
@@ -581,10 +581,10 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "director": "Francis Lawrence",
       "studio": "Lionsgate",
-      "budget_usd": 1,
+      "budget_usd": 150000000,
       "release_type": "wide",
       "genre": "Science Fiction / Action / Adventure",
-      "cast": "Joseph Zada, Mckenna Grace, Jesse Plemons, Ralph Fiennes",
+      "cast": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes",
       "notes": "Welcome to the Second Quarter Quell.",
       "youtube_trailer_id": "Dr060OLTodE"
     },
@@ -648,7 +648,7 @@
       "studio": "Netflix",
       "budget_usd": 200000000,
       "release_type": "limited",
-      "genre": "Thriller / Crime",
+      "genre": "Thriller / Crime / Comedy",
       "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II",
       "notes": "Penniless, pitiless... principled.",
       "youtube_trailer_id": "fJH-wfSXnWg"

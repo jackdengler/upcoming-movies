@@ -2,5 +2,110 @@
   "month": "November 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1673868,
+      "date": "2027-11-05",
+      "title": "Charlie vs the Chocolate Factory",
+      "director": "Jared Stern, Elaine Bogan",
+      "studio": "Netflix",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Animation / Fantasy / Family / Comedy",
+      "cast": "Kit Connor, Taika Waititi, Nicola Coughlan, Charithra Chandran",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1215281,
+      "date": "2027-11-05",
+      "title": "Naughty",
+      "director": "Olivia Wilde",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Drama / Adventure / Fantasy / Comedy",
+      "cast": "Jennifer Aniston, Peter Dinklage, Chase Sui Wonders, Regina Hall",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1710881,
+      "date": "2027-11-11",
+      "title": "Treasure Island",
+      "director": "Ridley Scott",
+      "studio": "—",
+      "budget_usd": 200000000,
+      "release_type": "wide",
+      "genre": "Adventure",
+      "cast": "Owen Cooper, Hugh Jackman, Hugh Grant",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1290568,
+      "date": "2027-11-12",
+      "title": "Margie Claus",
+      "director": "Kirk DeMicco",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Adventure / Animation / Fantasy / Comedy",
+      "cast": "Melissa McCarthy, Cole Escola, Jim Gaffigan, Andrew Scott",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 727389,
+      "date": "2027-11-12",
+      "title": "Seasons",
+      "director": "Drew Hancock",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Thriller",
+      "cast": "Lily James, Jack Reynor, Ron Perlman, Elizabeth McGovern",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1284510,
+      "date": "2027-11-12",
+      "title": "Tomorrow, and Tomorrow, and Tomorrow",
+      "director": "Sian Heder",
+      "studio": "Paramount Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Drama / Romance",
+      "cast": "Daisy Edgar-Jones, Sky Yang, Sean Kaufman",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1651461,
+      "date": "2027-11-19",
+      "title": "Untitled Daniels/Universal Event Film",
+      "director": "Daniel Kwan, Daniel Scheinert",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Action / &middot; / Comedy / &middot; / Sci-Fi",
+      "cast": "Matt Damon, Sandra Oh, Charles Melton, John Leguizamo",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1024604,
+      "date": "2027-11-24",
+      "title": "Frozen III",
+      "director": "Jennifer Lee",
+      "studio": "Walt Disney Studios Motion Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Adventure / Animation / Family / Fantasy / Comedy",
+      "cast": "Idina Menzel, Kristen Bell, Josh Gad, Jonathan Groff",
+      "notes": "",
+      "youtube_trailer_id": "0DzMdHODNf4"
+    }
+  ]
 }

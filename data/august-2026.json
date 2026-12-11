@@ -1,6 +1,6 @@
 {
   "month": "August 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -206,7 +206,7 @@
       "studio": "CMC Pictures",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Animation / Adventure / Comedy / Fantasy",
+      "genre": "Animation / Adventure / Comedy / Fantasy / Crime",
       "cast": "Chen Hao, Li Shaozhe, Lidong, Huang Guo",
       "notes": "",
       "youtube_trailer_id": "mvpFrJ5O2Ww"
@@ -222,7 +222,7 @@
       "genre": "Documentary / War",
       "cast": "Thaer Ahmad, Mark Perlmutter, Feroze Sidhwa, Rizk Abu Shaaira",
       "notes": "Do no harm.",
-      "youtube_trailer_id": "Be7_u8jzHzU"
+      "youtube_trailer_id": "ZlQWyvnWwgo"
     },
     {
       "tmdb_id": 1706696,
@@ -488,7 +488,7 @@
       "tmdb_id": 1341138,
       "date": "2026-08-21",
       "title": "Spa Weekend",
-      "director": "Jon Lucas, Scott Moore",
+      "director": "Scott Moore, Jon Lucas",
       "studio": "Black Bear",
       "budget_usd": 20000000,
       "release_type": "wide",
@@ -506,7 +506,7 @@
       "budget_usd": 10000000,
       "release_type": "wide",
       "genre": "Comedy / Horror / Romance",
-      "cast": "Hannah Einbinder, Gillian Anderson, Amanda Fix, Arthur Conti",
+      "cast": "Hannah Einbinder, Gillian Anderson, Amanda Fix, Quintessa Swindell",
       "notes": "Blood. Lust.",
       "youtube_trailer_id": "j9TsiTgYZGw"
     },

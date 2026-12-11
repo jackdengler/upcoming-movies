@@ -1,6 +1,6 @@
 {
   "month": "October 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -105,7 +105,7 @@
       "genre": "Comedy",
       "cast": "Owen Wilson, Matt Rife, Christine Ko, Christian Convery",
       "notes": "One epic night.",
-      "youtube_trailer_id": "o_pIiP1A0RY"
+      "youtube_trailer_id": "M2qnXhL5YxE"
     },
     {
       "tmdb_id": 1654086,
@@ -508,7 +508,7 @@
       "genre": "Documentary",
       "cast": "Magnus Carlsen, Wesley So, Jan Henric Buettner, Hans Niemann",
       "notes": "",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "sc7HX3f3-0g"
     },
     {
       "tmdb_id": 1737740,
@@ -871,7 +871,7 @@
       "release_type": "limited",
       "genre": "Horror",
       "cast": "Jackie Kelly, Jeffrey Decker, Brock Russell, Cecily Dowd",
-      "notes": "",
+      "notes": "From screen time... to scream time.",
       "youtube_trailer_id": "4DXcW6MzPeQ"
     },
     {
@@ -956,7 +956,7 @@
       "tmdb_id": 1195803,
       "date": "2026-10-23",
       "title": "Wicker",
-      "director": "Eleanor Wilson, Alex Huston Fischer",
+      "director": "Alex Huston Fischer, Eleanor Wilson",
       "studio": "Black Bear",
       "budget_usd": 10000000,
       "release_type": "wide",

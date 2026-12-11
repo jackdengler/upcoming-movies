@@ -2,5 +2,84 @@
   "month": "October 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1288211,
+      "date": "2027-10-01",
+      "title": "The Great Beyond",
+      "director": "J.J. Abrams",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Drama / Adventure / Action",
+      "cast": "Glen Powell, Jenna Ortega, Emma Mackey, Samuel L. Jackson",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1802866,
+      "date": "2027-10-01",
+      "title": "Untitled Denzel Washington/Christopher McQuarrie Thriller",
+      "director": "Christopher McQuarrie",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Thriller",
+      "cast": "Denzel Washington, Teyonah Parris, Miles Caton, Greg Tarzan Davis",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1755624,
+      "date": "2027-10-08",
+      "title": "Sleepover",
+      "director": "Jacob Chase",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror",
+      "cast": "Michelle Monaghan, Justin Theroux",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1615938,
+      "date": "2027-10-08",
+      "title": "The Haunting of Hotel Transylvania",
+      "director": "Alan Hawkins, Jennifer Kluska",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Animation / Comedy / Fantasy / Mystery / Family",
+      "cast": "Selena Gomez, Andy Samberg, Keegan-Michael Key",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1574840,
+      "date": "2027-10-15",
+      "title": "The Mummy: Book of the Dead",
+      "director": "Matt Bettinelli-Olpin, Tyler Gillett",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Adventure / Fantasy / Action",
+      "cast": "Brendan Fraser, Rachel Weisz, John Hannah, Oded Fehr",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1592452,
+      "date": "2027-10-27",
+      "title": "Paranormal Activity 8",
+      "director": "Ian Tuason",
+      "studio": "Paramount Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Mystery",
+      "cast": "Chase Yi, Sonia Mena, Maya da Costa, Drew Nelson",
+      "notes": "",
+      "youtube_trailer_id": null
+    }
+  ]
 }

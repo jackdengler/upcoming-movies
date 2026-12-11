@@ -2,5 +2,97 @@
   "month": "December 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1712303,
+      "date": "2027-12-10",
+      "title": "24 Jump Street",
+      "director": "Rodney Rothman",
+      "studio": "—",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Comedy / Action / Crime",
+      "cast": "Jonah Hill, Channing Tatum, Ice Cube",
+      "notes": "It took so long to make we had to skip one.",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1003598,
+      "date": "2027-12-17",
+      "title": "Avengers: Secret Wars",
+      "director": "Anthony Russo, Joe Russo",
+      "studio": "Walt Disney Studios Motion Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Science Fiction / Action / Adventure",
+      "cast": "Robert Downey Jr., Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1611116,
+      "date": "2027-12-17",
+      "title": "The Housemaid's Secret",
+      "director": "Paul Feig",
+      "studio": "Lionsgate",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Thriller / Mystery",
+      "cast": "Sydney Sweeney, Kirsten Dunst, Michele Morrone, Paul Anthony Kelly",
+      "notes": "",
+      "youtube_trailer_id": "NMQ_1XKgXT4"
+    },
+    {
+      "tmdb_id": 1090869,
+      "date": "2027-12-17",
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "director": "Andy Serkis",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Fantasy / Adventure / Action",
+      "cast": "Andy Serkis, Ian McKellen, Kate Winslet, Jamie Dornan",
+      "notes": "",
+      "youtube_trailer_id": "Rs3xKiooLls"
+    },
+    {
+      "tmdb_id": 1670080,
+      "date": "2027-12-22",
+      "title": "Buds",
+      "director": "—",
+      "studio": "Sony Pictures Releasing",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Animation / Comedy / Family / Fantasy",
+      "cast": "—",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1500229,
+      "date": "2027-12-25",
+      "title": "Alone at Dawn",
+      "director": "Ron Howard",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Drama / War",
+      "cast": "Adam Driver, Anne Hathaway, Betty Gilpin, Austin Amelio",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": null,
+      "date": "2027-12-25",
+      "title": "Untitled Nancy Meyers Film",
+      "director": "—",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Comedy / &middot; / Romance",
+      "cast": "Kieran Culkin, Beverly D'Angelo, Owen Wilson, Jude Law",
+      "notes": "",
+      "youtube_trailer_id": null
+    }
+  ]
 }

@@ -168,6 +168,8 @@
   --safe-right:  env(safe-area-inset-right);
 
   --tabbar-h: 64px;
+  --header-h: 0px;           /* live header height, set by app.js */
+  --chip-h:   28px;
 
   /* Interest-level palette — restrained, in-system warm tones */
   --level-must:      var(--color-accent);          /* Optimus yellow */
@@ -3086,3 +3088,83 @@ html { font-synthesis: none; }
   height: var(--rule);
   background: var(--color-accent-ink);
 }
+
+/* Month jump bar: sticks under the header; one square chip per month,
+   yellow for the month on screen, Expand / Collapse all on the right. */
+.month-nav {
+  position: sticky;
+  top: var(--header-h);
+  z-index: var(--z-elevated);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 calc(-1 * var(--space-4)) var(--space-1);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+.month-nav__chips {
+  display: flex;
+  gap: var(--space-1);
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.month-nav__chips::-webkit-scrollbar { display: none; }
+.month-nav__chip,
+.month-nav__all {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  min-height: var(--chip-h);
+  padding: var(--space-1) var(--space-2);
+  border-radius: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out),
+              color var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+}
+.month-nav__chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-1);
+  border: 1px solid var(--color-border-strong);
+  background: transparent;
+  color: var(--color-text);
+}
+.month-nav__count { color: var(--color-text-faint); }
+.month-nav__chip--past {
+  color: var(--color-text-dim);
+  border-style: dashed;
+}
+.month-nav__chip.is-active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+.month-nav__chip.is-active .month-nav__count { color: inherit; }
+.month-nav__all {
+  border: 0;
+  background: transparent;
+  color: var(--color-accent-ink);
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+.month-nav__chip:active,
+.month-nav__all:active { transform: scale(var(--press-scale)); }
+.month-nav__chip:focus-visible,
+.month-nav__all:focus-visible {
+  outline: var(--rule) solid var(--color-accent);
+  outline-offset: calc(-1 * var(--rule));
+}
+
+/* Calendar: the month title takes you back to today. */
+.calendar__month { cursor: pointer; }

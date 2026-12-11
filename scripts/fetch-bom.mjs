@@ -447,7 +447,33 @@ console.log(`BOM: ${bomRows.length} listing(s) for ${MONTH}`);
 // served something other than the calendar (bot wall, markup change) —
 // refuse to overwrite good data with an empty month. On 2026-10-26 this
 // wiped every month file and left the app blank.
-if (bomRows.length === 0) {
+//
+// The exception: a month far enough out (next year's later months) can
+// genuinely have nothing booked yet. With no listings on file to protect,
+// write the month empty — the app loads every month of this year and next,
+// and a missing file would 404 on every visit.
+const FAR_FUTURE_MONTHS = 6;
+const monthsAhead =
+  (Number(year) - now.getUTCFullYear()) * 12 + (Number(mm) - 1 - now.getUTCMonth());
+const monthName = new Date(`${year}-${mm}-01T12:00:00Z`).toLocaleString("en-US", {
+  month: "long",
+  timeZone: "UTC",
+});
+const filename = `data/${monthName.toLowerCase()}-${year}.json`;
+const hasListingsOnFile = (() => {
+  try {
+    return JSON.parse(readFileSync(filename, "utf8")).releases?.length > 0;
+  } catch {
+    return false;
+  }
+})();
+const nothingBookedYet =
+  bomRows.length === 0 && monthsAhead >= FAR_FUTURE_MONTHS && !hasListingsOnFile;
+if (nothingBookedYet) {
+  console.log(`Nothing booked yet for ${MONTH} (${monthsAhead} months out).`);
+}
+
+if (bomRows.length === 0 && !nothingBookedYet) {
   const pageTitle = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim() ?? "(none)";
   console.error(
     `No listings parsed for ${MONTH}; leaving existing data untouched. ` +
@@ -471,9 +497,6 @@ releases.sort(
   (a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title),
 );
 
-const monthName = new Date(`${year}-${mm}-01T12:00:00Z`).toLocaleString("en-US", {
-  month: "long",
-});
 const out = {
   month: `${monthName} ${year}`,
   updated: new Date().toISOString().slice(0, 10),
@@ -482,7 +505,6 @@ const out = {
 };
 
 mkdirSync("data", { recursive: true });
-const filename = `data/${monthName.toLowerCase()}-${year}.json`;
 const payload = JSON.stringify(out, null, 2) + "\n";
 
 let changed = true;

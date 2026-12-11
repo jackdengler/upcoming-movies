@@ -196,6 +196,22 @@ const saveInterestExpanded = () => {
   try { localStorage.setItem(INTEREST_EXPANDED_KEY, JSON.stringify(interestExpanded)); } catch {}
 };
 
+// Remember open/closed only when the user taps a summary. A <details> built
+// with `open` queues a toggle event of its own, so a "toggle" listener also
+// saved every programmatic open — search forces all months open, and that
+// overwrote the months the user had collapsed. A summary click covers taps,
+// Enter and Space. `transientWhileSearching`: month lists are forced open by
+// search, so taps there don't change the remembered state.
+function rememberOpenState(details, store, key, save, { transientWhileSearching = false } = {}) {
+  details.querySelector("summary")?.addEventListener("click", () => {
+    requestAnimationFrame(() => {
+      if (transientWhileSearching && searchQuery) return;
+      store[key] = details.open;
+      save();
+    });
+  });
+}
+
 const fmtDateShort = (iso) => {
   const d = new Date(iso + "T12:00:00");
   return d.toLocaleDateString(undefined, { weekday: "short", month: "long", day: "numeric" });
@@ -434,8 +450,11 @@ const monthFilename = (year, monthIdx) => {
   return `./data/${monthName}-${year}.json`;
 };
 
-async function loadYear(year) {
-  const urls = Array.from({ length: 12 }, (_, i) => monthFilename(year, i));
+// Loads every month file for the given years. Missing months (not yet
+// announced, or not fetched) 404 and are skipped.
+async function loadYears(years) {
+  const urls = years.flatMap((year) =>
+    Array.from({ length: 12 }, (_, i) => monthFilename(year, i)));
   const results = await Promise.all(
     urls.map((u) => fetch(u)
       .then((r) => (r.ok ? r.json() : null))
@@ -903,7 +922,7 @@ function renderMonth(bundle) {
   const details = el("details", {
       class: isPast ? "month month--past" : "month",
       open,
-      dataset: { monthKey: key },
+      dataset: { monthKey: key, storeKey: key, count: String(filtered.length) },
     },
     el("summary", { class: "month__summary" },
       el("span", { class: "month__chevron", "aria-hidden": "true" }),
@@ -913,21 +932,7 @@ function renderMonth(bundle) {
     el("div", { class: "month__body" }, ...groups.map(renderDateGroup)),
   );
 
-  details.addEventListener("toggle", () => {
-    expanded[key] = details.open;
-    saveExpanded();
-  });
-  // Backup: capture summary taps in case toggle event doesn't fire
-  // consistently (seen on iOS standalone PWA edge cases).
-  const summary = details.querySelector(".month__summary");
-  if (summary) {
-    summary.addEventListener("click", () => {
-      requestAnimationFrame(() => {
-        expanded[key] = details.open;
-        saveExpanded();
-      });
-    });
-  }
+  rememberOpenState(details, expanded, key, saveExpanded, { transientWhileSearching: true });
 
   return details;
 }
@@ -942,6 +947,146 @@ function sortMonthOrder(bundles) {
   past.sort((a, b) => monthKeyOf(a).localeCompare(monthKeyOf(b)));
   return [...rest, ...past];
 }
+
+
+// ---------- Month jump bar ----------
+// A sticky strip above a month list: one chip per month (tap to open it and
+// jump there), plus Expand all / Collapse all. The chip for the month at the
+// top of the screen is highlighted as you scroll. Months carry their
+// remember-key in data-store-key, so the bar works for both lists.
+
+const MONTH_SHORT = MONTH_NAMES.map((n) => n.slice(0, 3));
+const monthChipLabel = (yyyymm) => {
+  const [y, m] = yyyymm.split("-").map(Number);
+  if (!Number.isFinite(y) || !Number.isFinite(m)) return yyyymm;
+  return y === YEAR ? MONTH_SHORT[m - 1] : `${MONTH_SHORT[m - 1]} ’${String(y).slice(2)}`;
+};
+
+// Bar state per list element (New Releases and Rereleases each have one).
+const monthNavs = new Map(); // list -> { list, nav, months: [{ details, chip }], toggleAll }
+
+const monthsIn = (list) => [...list.querySelectorAll(":scope > details.month")];
+
+function unmountMonthNav(list) {
+  list.querySelector(":scope > .month-nav")?.remove();
+  monthNavs.delete(list);
+}
+
+function mountMonthNav(list) {
+  unmountMonthNav(list);
+  const details = monthsIn(list);
+  if (details.length < 2) return;
+
+  const chips = details.map((d) => el("button", {
+      type: "button",
+      class: `month-nav__chip${d.classList.contains("month--past") ? " month-nav__chip--past" : ""}`,
+      dataset: { monthKey: d.dataset.monthKey },
+      "aria-label": `Jump to ${fmtMonthLabel(d.dataset.monthKey)}`,
+    },
+    el("span", { class: "month-nav__label", text: monthChipLabel(d.dataset.monthKey) }),
+    el("span", { class: "month-nav__count", text: d.dataset.count || "" }),
+  ));
+  const toggleAll = el("button", { type: "button", class: "month-nav__all" });
+  const nav = el("nav", { class: "month-nav", "aria-label": "Months" },
+    el("div", { class: "month-nav__chips" }, ...chips),
+    toggleAll,
+  );
+  list.prepend(nav);
+
+  const state = { list, nav, toggleAll, months: details.map((d, i) => ({ details: d, chip: chips[i] })) };
+  monthNavs.set(list, state);
+
+  const setOpen = (d, open) => {
+    d.open = open;
+    if (!searchQuery) expanded[d.dataset.storeKey] = open;
+  };
+  for (const { details: d, chip } of state.months) {
+    chip.addEventListener("click", () => {
+      setOpen(d, true);
+      saveExpanded();
+      scrollToMonth(state, d);
+      setActiveMonthChip(state, chip);
+    });
+    d.addEventListener("toggle", () => syncToggleAll(state));
+  }
+  toggleAll.addEventListener("click", () => {
+    const open = !state.months.every(({ details: d }) => d.open);
+    for (const { details: d } of state.months) setOpen(d, open);
+    saveExpanded();
+    syncToggleAll(state);
+    // Collapsing everything leaves the page short; bring the bar back up.
+    if (!open) scrollToMonth(state, state.months[0].details);
+  });
+  syncToggleAll(state);
+  requestAnimationFrame(updateActiveMonthChips);
+}
+
+function syncToggleAll(state) {
+  const allOpen = state.months.every(({ details: d }) => d.open);
+  state.toggleAll.textContent = allOpen ? "Collapse all" : "Expand all";
+  state.toggleAll.setAttribute("aria-label", allOpen ? "Collapse all months" : "Expand all months");
+}
+
+// The bar pins under the sticky header, whose height changes with the
+// filter rows; keep --header-h in step with it.
+(() => {
+  const header = document.querySelector(".app-header");
+  if (!header) return;
+  const set = () => document.documentElement.style.setProperty(
+    "--header-h", `${header.getBoundingClientRect().height}px`);
+  set();
+  if ("ResizeObserver" in window) new ResizeObserver(set).observe(header);
+})();
+
+// Bottom edge of the sticky header: where the bar pins.
+const stickyTop = () => document.querySelector(".app-header")?.getBoundingClientRect().bottom || 0;
+
+function scrollToMonth(state, d) {
+  const offset = stickyTop() + state.nav.offsetHeight;
+  const top = d.getBoundingClientRect().top + window.scrollY - offset;
+  const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
+}
+
+function setActiveMonthChip(state, chip) {
+  for (const m of state.months) {
+    const on = m.chip === chip;
+    m.chip.classList.toggle("is-active", on);
+    if (on) m.chip.setAttribute("aria-current", "true");
+    else m.chip.removeAttribute("aria-current");
+  }
+  // Keep the active chip in view inside the strip without moving the page.
+  const strip = chip.parentElement;
+  const left = chip.offsetLeft - strip.offsetLeft;
+  if (left < strip.scrollLeft || left + chip.offsetWidth > strip.scrollLeft + strip.clientWidth) {
+    strip.scrollLeft = left - (strip.clientWidth - chip.offsetWidth) / 2;
+  }
+}
+
+// Highlight the chip of the month at the top of the screen, for whichever
+// list is showing.
+function updateActiveMonthChips() {
+  for (const state of monthNavs.values()) {
+    if (!state.list.isConnected || state.list.offsetParent === null) continue;
+    const line = stickyTop() + state.nav.offsetHeight + 1;
+    let current = state.months[0];
+    for (const m of state.months) {
+      if (m.details.getBoundingClientRect().top <= line) current = m;
+      else break;
+    }
+    setActiveMonthChip(state, current.chip);
+  }
+}
+
+let monthNavScrollPending = false;
+window.addEventListener("scroll", () => {
+  if (monthNavScrollPending) return;
+  monthNavScrollPending = true;
+  requestAnimationFrame(() => {
+    monthNavScrollPending = false;
+    updateActiveMonthChips();
+  });
+}, { passive: true });
 
 // ---------- Interests tab rendering ----------
 
@@ -1098,19 +1243,7 @@ function renderReleasesInterestsTab(bundles) {
       )
     );
 
-    details.addEventListener("toggle", () => {
-      interestExpanded[lv] = details.open;
-      saveInterestExpanded();
-    });
-    const summary = details.querySelector(".month__summary");
-    if (summary) {
-      summary.addEventListener("click", () => {
-        requestAnimationFrame(() => {
-          interestExpanded[lv] = details.open;
-          saveInterestExpanded();
-        });
-      });
-    }
+    rememberOpenState(details, interestExpanded, lv, saveInterestExpanded);
 
     list.appendChild(details);
   }
@@ -1305,19 +1438,7 @@ function renderRereleasesInterestsTab() {
       )
     );
 
-    details.addEventListener("toggle", () => {
-      interestExpanded[cat] = details.open;
-      saveInterestExpanded();
-    });
-    const summary = details.querySelector(".month__summary");
-    if (summary) {
-      summary.addEventListener("click", () => {
-        requestAnimationFrame(() => {
-          interestExpanded[cat] = details.open;
-          saveInterestExpanded();
-        });
-      });
-    }
+    rememberOpenState(details, interestExpanded, cat, saveInterestExpanded);
 
     list.appendChild(details);
   }
@@ -2057,6 +2178,7 @@ function renderYearTab(bundles) {
 
   const list = document.getElementById("list");
   list.innerHTML = "";
+  unmountMonthNav(list);
 
   const rendered = [];
   for (const b of bundles) {
@@ -2075,6 +2197,7 @@ function renderYearTab(bundles) {
   empty.hidden = true;
 
   for (const node of rendered) list.appendChild(node);
+  mountMonthNav(list);
 }
 
 // ---------- Calendar tab rendering ----------
@@ -2686,6 +2809,7 @@ function renderRepertoryTab() {
   const empty = document.getElementById("empty-repertory");
   if (!list || !empty) return;
   list.innerHTML = "";
+  unmountMonthNav(list);
 
   const data = repertoryState.data;
   const screenings = activeScreenings();
@@ -2719,15 +2843,18 @@ function renderRepertoryTab() {
     if (!entries.length) continue;
     renderedAny = true;
     const defaultOpen = monthKey === CURRENT_MONTH_KEY || monthKey === NEXT_MONTH_KEY;
+    // Own key space: collapsing a month here mustn't fold the same month
+    // in New Releases.
+    const storeKey = `rep:${monthKey}`;
     const open = searchQuery
       ? true
-      : (monthKey in expanded ? expanded[monthKey] : defaultOpen);
+      : (storeKey in expanded ? expanded[storeKey] : defaultOpen);
     const isPast = monthKey < CURRENT_MONTH_KEY;
 
     const details = el("details", {
         class: isPast ? "month month--past" : "month",
         open,
-        dataset: { monthKey },
+        dataset: { monthKey, storeKey, count: String(entries.length) },
       },
       el("summary", { class: "month__summary" },
         el("span", { class: "month__chevron", "aria-hidden": "true" }),
@@ -2741,22 +2868,11 @@ function renderRepertoryTab() {
       ),
     );
 
-    details.addEventListener("toggle", () => {
-      expanded[monthKey] = details.open;
-      saveExpanded();
-    });
-    const summary = details.querySelector(".month__summary");
-    if (summary) {
-      summary.addEventListener("click", () => {
-        requestAnimationFrame(() => {
-          expanded[monthKey] = details.open;
-          saveExpanded();
-        });
-      });
-    }
+    rememberOpenState(details, expanded, storeKey, saveExpanded, { transientWhileSearching: true });
 
     list.appendChild(details);
   }
+  mountMonthNav(list);
 
   if (!renderedAny) {
     empty.textContent = searchQuery
@@ -2858,7 +2974,7 @@ const CHEVRON_DOWN_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentCo
 
 // Lookup of normalized director name → matched releases. Repertory screenings
 // don't carry a director field, so they're not in this index. Built once after
-// loadYear settles; re-render of the Directors tab re-reads it.
+// loadYears settles; re-render of the Directors tab re-reads it.
 const directorIndex = new Map();
 // Display-name list (preserves original spelling) sorted alphabetically, used
 // to power autocomplete suggestions in the Add/Edit dialog.
@@ -3709,7 +3825,7 @@ Directors.onChange(() => {
 // releases inline and its recent (already-released) ones on expand.
 
 // Lookup of normalized studio name → releases in the loaded schedule. Built
-// once after loadYear settles, alongside the director index.
+// once after loadYears settles, alongside the director index.
 const studioIndex = new Map();
 // Distinct studios seen in the data (display spelling preserved), for the
 // Add-studio autocomplete.
@@ -4590,6 +4706,34 @@ searchClearBtn?.addEventListener("click", () => {
 
 document.getElementById("cal-prev")?.addEventListener("click", () => shiftCalendar(-1));
 document.getElementById("cal-next")?.addEventListener("click", () => shiftCalendar(1));
+
+// Swipe the grid sideways to change month; tap the month title to come back
+// to today.
+(() => {
+  const grid = document.getElementById("cal-grid");
+  if (!grid) return;
+  let start = null;
+  grid.addEventListener("touchstart", (e) => {
+    const t = e.touches[0];
+    start = e.touches.length === 1 ? { x: t.clientX, y: t.clientY } : null;
+  }, { passive: true });
+  grid.addEventListener("touchend", (e) => {
+    if (!start) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    start = null;
+    if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    shiftCalendar(dx < 0 ? 1 : -1);
+  }, { passive: true });
+})();
+document.getElementById("cal-month")?.addEventListener("click", () => {
+  if (calState.year === YEAR && calState.monthIdx === now.getMonth()) return;
+  calState.year = YEAR;
+  calState.monthIdx = now.getMonth();
+  calState.selected = TODAY;
+  renderCalendarTab(allBundles);
+});
 document.getElementById("cal-grid")?.addEventListener("click", (e) => {
   const cell = e.target.closest(".calendar__cell");
   if (!cell) return;
@@ -4831,7 +4975,7 @@ Interests.onChange(() => {
   requestAnimationFrame(flushInterestsChange);
 });
 
-Promise.all([loadYear(YEAR), loadRepertory(), Interests.load(), Directors.load(), Studios.load()])
+Promise.all([loadYears([YEAR, YEAR + 1]), loadRepertory(), Interests.load(), Directors.load(), Studios.load()])
   .then(([bundles, repertory]) => {
     allBundles = bundles;
     buildDirectorIndex(bundles);

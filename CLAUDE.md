@@ -19,7 +19,9 @@ Key files:
   default seed of major distributors on first run.
 - `sw.js` — service worker. **Bump `CACHE` version when shipping any
   shell/style/JS change**, or returning users keep the old cached copy.
-- `data/*.json` — month-keyed release data + `repertory.json`.
+- `data/*.json` — month-keyed release data (this year and next; far-future
+  months with nothing booked yet are written empty so the app never 404s)
+  + `repertory.json`.
 - `scripts/fetch-*.mjs` — refresh release data, run by a workflow in
   `.github/workflows/`.
 

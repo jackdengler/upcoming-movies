@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       month:
-        description: "Month (YYYY-MM). Leave blank to fetch the whole current year."
+        description: "Month (YYYY-MM). Leave blank to fetch this year and next."
         required: false
         default: ""
   push:
@@ -38,10 +38,13 @@ jobs:
           if [ -n "${{ inputs.month }}" ]; then
             echo "months=${{ inputs.month }}" >> "$GITHUB_OUTPUT"
           else
+            # This year and next, so announced releases show up a year out.
             YEAR=$(date -u +%Y)
             LIST=""
-            for M in 01 02 03 04 05 06 07 08 09 10 11 12; do
-              LIST="$LIST $YEAR-$M"
+            for Y in "$YEAR" "$((YEAR + 1))"; do
+              for M in 01 02 03 04 05 06 07 08 09 10 11 12; do
+                LIST="$LIST $Y-$M"
+              done
             done
             echo "months=$LIST" >> "$GITHUB_OUTPUT"
           fi

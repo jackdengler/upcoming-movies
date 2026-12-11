@@ -10,6 +10,8 @@ on:
         required: false
         default: ""
   push:
+    # main only: a run on a feature branch would commit data to that branch.
+    branches: [main]
     paths:
       - ".github/workflows/refresh-data.yml"
       - "scripts/fetch-bom.mjs"

@@ -2,5 +2,45 @@
   "month": "September 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1554353,
+      "date": "2027-09-03",
+      "title": "The Simpsons vs. The Future: The Movie",
+      "director": "Rob Oliver, Mike B. Anderson",
+      "studio": "20th Century Studios",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Animation / Comedy / Science Fiction",
+      "cast": "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith",
+      "notes": "Homer's coming back for seconds.",
+      "youtube_trailer_id": "mbkjiQ4JYnw"
+    },
+    {
+      "tmdb_id": 1544162,
+      "date": "2027-09-10",
+      "title": "The Conjuring: First Communion",
+      "director": "Rodrigue Huart",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror",
+      "cast": "Garrett Wareing, Amanda Fix, Matthias Schweighöfer, Marta Kessler",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1122220,
+      "date": "2027-09-24",
+      "title": "The Blair Witch Project Reboot",
+      "director": "Dylan Clark",
+      "studio": "Lionsgate",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror",
+      "cast": "Patrick Scott McDermott, Dominic Bogart, Mila Hayhurst, Holly Hayhurst",
+      "notes": "",
+      "youtube_trailer_id": "gLgocvY-9rE"
+    }
+  ]
 }

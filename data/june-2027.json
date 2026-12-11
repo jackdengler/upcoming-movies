@@ -2,5 +2,110 @@
   "month": "June 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1150369,
+      "date": "2027-06-04",
+      "title": "John Rambo",
+      "director": "Jalmari Helander",
+      "studio": "Lionsgate",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Action / Drama / Thriller",
+      "cast": "Noah Centineo, David Harbour, Yao, Jason Tobin",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1482214,
+      "date": "2027-06-04",
+      "title": "Skeletons",
+      "director": "JT Mollner",
+      "studio": "Columbia Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror",
+      "cast": "Brie Larson, Kyle Gallner, Willa Fitzgerald, Ione Skye",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1458319,
+      "date": "2027-06-11",
+      "title": "How to Train Your Dragon 2",
+      "director": "Dean DeBlois",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Action / Adventure / Family / Fantasy",
+      "cast": "Mason Thames, Nico Parker, Cate Blanchett, Gerard Butler",
+      "notes": "New worlds, new dragons.",
+      "youtube_trailer_id": "M34P44nuRRc"
+    },
+    {
+      "tmdb_id": 1303855,
+      "date": "2027-06-11",
+      "title": "Possession",
+      "director": "Parker Finn",
+      "studio": "Paramount Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Thriller",
+      "cast": "Margaret Qualley, Callum Turner, Paul Dano, Diego Calva",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 911916,
+      "date": "2027-06-18",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "director": "Bob Persichetti, Justin K. Thompson",
+      "studio": "Columbia Pictures",
+      "budget_usd": 125000000,
+      "release_type": "wide",
+      "genre": "Animation / Action / Adventure / Science Fiction",
+      "cast": "Shameik Moore, Jharrel Jerome, Brian Tyree Henry, Oscar Isaac",
+      "notes": "You gotta make a choice. Or the choice makes you.",
+      "youtube_trailer_id": "pDFKv81BxFU"
+    },
+    {
+      "tmdb_id": null,
+      "date": "2027-06-25",
+      "title": "The Hole",
+      "director": "—",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Drama / &middot; / Mystery / &middot; / Thriller",
+      "cast": "Theo James, Christian Slater, Hoyeon, Kat Foster",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1221973,
+      "date": "2027-06-25",
+      "title": "Untitled Ocean's Prequel",
+      "director": "Bradley Cooper",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Crime",
+      "cast": "Margot Robbie, Bradley Cooper, Wagner Moura, Omar Sy",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 421892,
+      "date": "2027-06-30",
+      "title": "Shrek 5",
+      "director": "Walt Dohrn, Conrad Vernon",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Comedy / Animation / Fantasy / Adventure / Family",
+      "cast": "Mike Myers, Eddie Murphy, Cameron Diaz, Marcello Hernández",
+      "notes": "The All-Star returns.",
+      "youtube_trailer_id": "Swiz1XyfhcI"
+    }
+  ]
 }

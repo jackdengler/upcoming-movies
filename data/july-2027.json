@@ -2,5 +2,84 @@
   "month": "July 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 1523140,
+      "date": "2027-07-09",
+      "title": "Man of Tomorrow",
+      "director": "James Gunn",
+      "studio": "Warner Bros.",
+      "budget_usd": 330000000,
+      "release_type": "wide",
+      "genre": "Action / Science Fiction / Adventure",
+      "cast": "David Corenswet, Nicholas Hoult, Rachel Brosnahan, Lars Eidinger",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1327717,
+      "date": "2027-07-16",
+      "title": "Crawl 2",
+      "director": "Alexandre Aja",
+      "studio": "Paramount Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Thriller",
+      "cast": "Mason Gooding, Emily Rudd, Sarah Niles, Ray Panthaki",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1646360,
+      "date": "2027-07-16",
+      "title": "Fake Skating",
+      "director": "Josh Boone",
+      "studio": "Columbia Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Romance / Comedy",
+      "cast": "Amélie Hoeferle, Graham Campbell, Bruce Greenwood, Johnny Knoxville",
+      "notes": "",
+      "youtube_trailer_id": "IY8RAALLic8"
+    },
+    {
+      "tmdb_id": 1461519,
+      "date": "2027-07-23",
+      "title": "A Minecraft Movie: Squared",
+      "director": "Jared Hess",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Family / Fantasy / Comedy / Adventure",
+      "cast": "Jason Momoa, Jack Black, Kirsten Dunst, Danielle Brooks",
+      "notes": "",
+      "youtube_trailer_id": "IIzqy4V6rAQ"
+    },
+    {
+      "tmdb_id": 1324923,
+      "date": "2027-07-30",
+      "title": "A Quiet Place Part III",
+      "director": "John Krasinski",
+      "studio": "Paramount Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Science Fiction / Thriller",
+      "cast": "Emily Blunt, Cillian Murphy, Noah Jupe, Millicent Simmonds",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1658611,
+      "date": "2027-07-30",
+      "title": "The Comebacker",
+      "director": "Marielle Heller",
+      "studio": "Sony Pictures Releasing",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Drama",
+      "cast": "Tom Hanks, Callum Turner, Patricia Clarkson, Amy Madigan",
+      "notes": "",
+      "youtube_trailer_id": null
+    }
+  ]
 }

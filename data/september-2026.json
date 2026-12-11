@@ -1,13 +1,13 @@
 {
   "month": "September 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "source": "Box Office Mojo",
   "releases": [
     {
       "tmdb_id": 1101412,
       "date": "2026-09-02",
       "title": "Fall 2: Deadpoint",
-      "director": "Michael Spierig, Peter Spierig",
+      "director": "Peter Spierig, Michael Spierig",
       "studio": "Lionsgate",
       "budget_usd": 3000000,
       "release_type": "wide",
@@ -683,7 +683,7 @@
       "tmdb_id": 1736129,
       "date": "2026-09-25",
       "title": "Deep in the Heart 2: Texas Rivers",
-      "director": "—",
+      "director": "Ben Masters",
       "studio": "Fin & Fur Films",
       "budget_usd": null,
       "release_type": "limited",
@@ -896,7 +896,7 @@
       "budget_usd": 750000,
       "release_type": "limited",
       "genre": "Documentary",
-      "cast": "Yuval Abraham, Benjamin Netanyahu",
+      "cast": "Yuval Abraham, Benjamin Netanyahu, Isaac Herzog, Yoav Gallant",
       "notes": "A window into systems of mass killing.",
       "youtube_trailer_id": "40KW6knYMo4"
     }

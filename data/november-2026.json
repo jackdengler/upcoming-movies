@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -170,13 +170,13 @@
       "genre": "Drama / History",
       "cast": "KJ Apa, Jason Alexander, Max Casella, Sarah Drew",
       "notes": "A Hollywood icon. An American hero. A wonderful life.",
-      "youtube_trailer_id": "4nrB_T3F53Y"
+      "youtube_trailer_id": "az5VqCnDuu4"
     },
     {
       "tmdb_id": 1241052,
       "date": "2026-11-06",
       "title": "Mouse",
-      "director": "Kelly O'Sullivan, Alex Thompson",
+      "director": "Alex Thompson, Kelly O'Sullivan",
       "studio": "IFC Films",
       "budget_usd": 3000000,
       "release_type": "limited",
@@ -194,7 +194,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Documentary",
-      "cast": "Mike Tunalaaq Gibbons, Saad Kassis-Mohamed",
+      "cast": "Mike Tunalaaq Gibbons",
       "notes": "The bear is back.",
       "youtube_trailer_id": "dL4lFKY8Cy4"
     },
@@ -294,7 +294,7 @@
       "date": "2026-11-13",
       "title": "Ebenezer",
       "director": "Ti West",
-      "studio": "Paramount Pictures International",
+      "studio": "Paramount Pictures",
       "budget_usd": 38000000,
       "release_type": "wide",
       "genre": "Fantasy / Comedy",
@@ -521,7 +521,7 @@
       "genre": "Drama",
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn",
       "notes": "Live. Gloriously.",
-      "youtube_trailer_id": "TpNEh5vvAns"
+      "youtube_trailer_id": "uXc8m8lFxqo"
     },
     {
       "tmdb_id": 1286656,

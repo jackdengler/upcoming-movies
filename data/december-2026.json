@@ -1,6 +1,6 @@
 {
   "month": "December 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -53,7 +53,7 @@
       "genre": "Drama",
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn",
       "notes": "Live. Gloriously.",
-      "youtube_trailer_id": "TpNEh5vvAns"
+      "youtube_trailer_id": "uXc8m8lFxqo"
     },
     {
       "tmdb_id": 1125822,
@@ -131,7 +131,7 @@
       "genre": "Crime / Thriller / Drama",
       "cast": "John Travolta, Dermot Mulroney, Mandy Patinkin, Jefferson White",
       "notes": "Betrayed by power. Fuelled by revenge.",
-      "youtube_trailer_id": "8N9e-skJ3hw"
+      "youtube_trailer_id": "WCAR-SGbR24"
     },
     {
       "tmdb_id": 940009,
@@ -232,7 +232,7 @@
       "studio": "Bleecker Street Media",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Music",
+      "genre": "Music / Documentary",
       "cast": "George Michael, Deon Estus, Moyes Lucas, Carlos Rios",
       "notes": "Experience the iconic 1988 concert.",
       "youtube_trailer_id": "H_NwyHRY9yk"
@@ -301,6 +301,19 @@
       "cast": "Mahshad Bahraminejad, Hana Mana, Farzad Karen, Zohreh Pirnia",
       "notes": "",
       "youtube_trailer_id": "ld465IU0NGY"
+    },
+    {
+      "tmdb_id": 1412795,
+      "date": "2026-12-11",
+      "title": "The Spiral",
+      "director": "Paolo Strippoli",
+      "studio": "Warner Bros.",
+      "budget_usd": 5500000,
+      "release_type": "limited",
+      "genre": "Drama / Thriller",
+      "cast": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini, Valeria Bruni Tedeschi",
+      "notes": "",
+      "youtube_trailer_id": "DC8LYmFn3TY"
     },
     {
       "tmdb_id": 1832527,
@@ -385,7 +398,7 @@
       "date": "2026-12-23",
       "title": "The Angry Birds Movie 3",
       "director": "John Rice",
-      "studio": "Paramount Pictures International",
+      "studio": "Paramount Pictures",
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Adventure / Animation / Comedy / Family",
@@ -437,7 +450,7 @@
       "date": "2026-12-25",
       "title": "Mr. Irrelevant",
       "director": "Jonathan Levine",
-      "studio": "Paramount Pictures International",
+      "studio": "Paramount Pictures",
       "budget_usd": 36000000,
       "release_type": "wide",
       "genre": "Drama",
@@ -453,8 +466,8 @@
       "studio": "Focus Features",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Horror / Drama",
-      "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach",
+      "genre": "Fantasy / Horror",
+      "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Vidal Arzoni",
       "notes": "Every nightmare has a beginning.",
       "youtube_trailer_id": "CL1EFACsWag"
     },

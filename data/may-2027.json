@@ -2,5 +2,97 @@
   "month": "May 2027",
   "updated": "2026-12-11",
   "source": "Box Office Mojo",
-  "releases": []
+  "releases": [
+    {
+      "tmdb_id": 532652,
+      "date": "2027-05-06",
+      "title": "The Resurrection of the Christ: Part One",
+      "director": "Mel Gibson",
+      "studio": "Lionsgate",
+      "budget_usd": 250000000,
+      "release_type": "wide",
+      "genre": "Drama",
+      "cast": "Jaakko Ohtonen, Mariela Garriga, Kasia Smutniak, Pier Luigi Pasino",
+      "notes": "",
+      "youtube_trailer_id": "-cwD-lYN2Bo"
+    },
+    {
+      "tmdb_id": 1540936,
+      "date": "2027-05-07",
+      "title": "Anything But Ghosts",
+      "director": "Curry Barker",
+      "studio": "Focus Features",
+      "budget_usd": 5000000,
+      "release_type": "wide",
+      "genre": "Horror / Comedy",
+      "cast": "Curry Barker, Cooper Tomlinson, Aaron Paul, Bryce Dallas Howard",
+      "notes": "",
+      "youtube_trailer_id": "t6JSCKgsKec"
+    },
+    {
+      "tmdb_id": 1109469,
+      "date": "2027-05-07",
+      "title": "Beach Read",
+      "director": "Yulin Kuang",
+      "studio": "Walt Disney Studios Motion Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Romance / Comedy",
+      "cast": "Phoebe Dynevor, Patrick Schwarzenegger, Kevin Bacon, Andie MacDowell",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 556682,
+      "date": "2027-05-14",
+      "title": "F.A.S.T.",
+      "director": "Ben Richardson",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Thriller / Action / Crime",
+      "cast": "Brandon Sklenar, Juliana Canfield, LaKeith Stanfield, Sam Claflin",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1138528,
+      "date": "2027-05-21",
+      "title": "Bad Fairies",
+      "director": "Megan Nicole Dong",
+      "studio": "Warner Bros.",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Adventure / Animation / Comedy / Fantasy / Family",
+      "cast": "Cynthia Erivo, Kylie Minogue, Ncuti Gatwa, Jonathan Groff",
+      "notes": "",
+      "youtube_trailer_id": "3FgM-5gtMC4"
+    },
+    {
+      "tmdb_id": 1273739,
+      "date": "2027-05-21",
+      "title": "The Catch",
+      "director": "Dave McCary",
+      "studio": "Universal Pictures",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Comedy / Romance",
+      "cast": "Emma Stone, Chris Pine, Ashley Padilla, Druski",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1417668,
+      "date": "2027-05-28",
+      "title": "Star Wars: Starfighter",
+      "director": "Shawn Levy",
+      "studio": "Walt Disney Studios Motion Pictures",
+      "budget_usd": 226500000,
+      "release_type": "wide",
+      "genre": "Science Fiction / Adventure / Action",
+      "cast": "Ryan Gosling, Flynn Gray, Mia Goth, Matt Smith",
+      "notes": "",
+      "youtube_trailer_id": "-2--8j4JRcI"
+    }
+  ]
 }

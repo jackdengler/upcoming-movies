@@ -1,6 +1,6 @@
 {
   "month": "December 2027",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -52,8 +52,8 @@
       "release_type": "wide",
       "genre": "Fantasy / Adventure / Action",
       "cast": "Andy Serkis, Ian McKellen, Kate Winslet, Jamie Dornan",
-      "notes": "",
-      "youtube_trailer_id": "Rs3xKiooLls"
+      "notes": "The hunt begins here.",
+      "youtube_trailer_id": "xzusELQ8lJU"
     },
     {
       "tmdb_id": 1670080,
@@ -76,7 +76,7 @@
       "studio": "Amazon MGM Studios",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Drama / War",
+      "genre": "Drama / War / History",
       "cast": "Adam Driver, Anne Hathaway, Betty Gilpin, Austin Amelio",
       "notes": "",
       "youtube_trailer_id": null

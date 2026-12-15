@@ -1,6 +1,6 @@
 {
   "month": "April 2027",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -26,6 +26,19 @@
       "release_type": "wide",
       "genre": "Action / Thriller",
       "cast": "Michelle Yeoh, Martin Freeman, Yuri Kolokolnikov, Laurie Davidson",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": null,
+      "date": "2027-04-09",
+      "title": "Adventures in Odyssey: The Movie",
+      "director": "—",
+      "studio": "Angel",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Adventure / &middot; / Animation / &middot; / Family",
+      "cast": "James Arnold Taylor, Jess Harnell, Roger L. Jackson, Rodney Saulsberry",
       "notes": "",
       "youtube_trailer_id": null
     },
@@ -56,17 +69,17 @@
       "youtube_trailer_id": "sjLK-uc_axg"
     },
     {
-      "tmdb_id": null,
+      "tmdb_id": 1799716,
       "date": "2027-04-09",
       "title": "The Trip to the Northern Lights",
-      "director": "—",
+      "director": "Michael Winterbottom",
       "studio": "—",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Comedy",
+      "genre": "Adventure / Comedy",
       "cast": "Steve Coogan, Rob Brydon",
       "notes": "",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "iBNCM8V7_bU"
     },
     {
       "tmdb_id": 1381087,

@@ -1,6 +1,6 @@
 {
   "month": "February 2027",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -69,6 +69,19 @@
       "youtube_trailer_id": "7raKJKp46Z0"
     },
     {
+      "tmdb_id": 1514328,
+      "date": "2027-02-10",
+      "title": "Wishful Thinking",
+      "director": "Graham Parkes",
+      "studio": "Sony Pictures Classics",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Romance / Comedy / Science Fiction",
+      "cast": "Maya Hawke, Lewis Pullman, Amita Rao, Eric Rahill",
+      "notes": "",
+      "youtube_trailer_id": "Mkpes656-Hs"
+    },
+    {
       "tmdb_id": 1804306,
       "date": "2027-02-12",
       "title": "Ghosted",
@@ -121,19 +134,6 @@
       "youtube_trailer_id": "qfoQF9k9HQQ"
     },
     {
-      "tmdb_id": 1514328,
-      "date": "2027-02-12",
-      "title": "Wishful Thinking",
-      "director": "Graham Parkes",
-      "studio": "Sony Pictures Classics",
-      "budget_usd": null,
-      "release_type": "limited",
-      "genre": "Romance / Comedy / Science Fiction",
-      "cast": "Maya Hawke, Lewis Pullman, Amita Rao, Eric Rahill",
-      "notes": "",
-      "youtube_trailer_id": null
-    },
-    {
       "tmdb_id": 1537546,
       "date": "2027-02-19",
       "title": "Babies",
@@ -145,6 +145,19 @@
       "cast": "Anna Kendrick, Seth Rogen, Issa Rae, Dan Stevens",
       "notes": "",
       "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1135582,
+      "date": "2027-02-19",
+      "title": "Dao",
+      "director": "Alain Gomis",
+      "studio": "Janus Films",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Drama",
+      "cast": "Katy Correa, D’Johé Kouadio, Samir Guesmi, Mike Etienne",
+      "notes": "",
+      "youtube_trailer_id": "TQwKj4ZfQek"
     },
     {
       "tmdb_id": 1472837,
@@ -194,7 +207,7 @@
       "budget_usd": 22000000,
       "release_type": "limited",
       "genre": "Thriller / Animation",
-      "cast": "Kevin Sorbo, Sam Sorbo, Amanda Schoonover, Danny Fehsenfeld",
+      "cast": "Kevin Sorbo, Sam Sorbo, Amanda Schoonover, Aaron Groben",
       "notes": "The End of The World Did Happen",
       "youtube_trailer_id": "O-uotniHNNU"
     },

@@ -1,21 +1,8 @@
 {
   "month": "December 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
-    {
-      "tmdb_id": 1301248,
-      "date": "2026-12-04",
-      "title": "2 Aile Arasinda",
-      "director": "Ozan Açıktan",
-      "studio": "N/A",
-      "budget_usd": null,
-      "release_type": "limited",
-      "genre": "Comedy",
-      "cast": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut",
-      "notes": "",
-      "youtube_trailer_id": null
-    },
     {
       "tmdb_id": 1198746,
       "date": "2026-12-04",
@@ -126,12 +113,25 @@
       "title": "November 1963",
       "director": "Roland Joffé",
       "studio": "Ketchup Entertainment",
-      "budget_usd": null,
+      "budget_usd": 25000000,
       "release_type": "limited",
       "genre": "Crime / Thriller / Drama",
       "cast": "John Travolta, Dermot Mulroney, Mandy Patinkin, Jefferson White",
       "notes": "Betrayed by power. Fuelled by revenge.",
       "youtube_trailer_id": "WCAR-SGbR24"
+    },
+    {
+      "tmdb_id": 1595210,
+      "date": "2026-12-04",
+      "title": "Nuisance Bear",
+      "director": "Gabriela Osio Vanden, Jack Weisman",
+      "studio": "MUBI",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Documentary",
+      "cast": "Mike Tunalaaq Gibbons",
+      "notes": "The bear is back.",
+      "youtube_trailer_id": "dL4lFKY8Cy4"
     },
     {
       "tmdb_id": 940009,
@@ -143,7 +143,7 @@
       "release_type": "limited",
       "genre": "Animation / Science Fiction / Crime / Mystery",
       "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale",
-      "notes": "The taller the skyscrapers, the longer the shadows.",
+      "notes": "Detectives for hire. Seriously, please hire them.",
       "youtube_trailer_id": "oAmCTknTA6I"
     },
     {
@@ -181,7 +181,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Comedy / Drama",
-      "cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones, Da'Vine Joy Randolph",
+      "cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones, Zach Galifianakis",
       "notes": "Lie, cheat and deal.",
       "youtube_trailer_id": "2ZW9QDB_PHA"
     },
@@ -210,19 +210,6 @@
       "cast": "Soraya Akhlaghi",
       "notes": "",
       "youtube_trailer_id": "HBlaV0xOBLI"
-    },
-    {
-      "tmdb_id": 1630464,
-      "date": "2026-12-11",
-      "title": "Clarissa",
-      "director": "Chuko Esiri, Arie Esiri",
-      "studio": "Neon",
-      "budget_usd": 5000000,
-      "release_type": "limited",
-      "genre": "Drama",
-      "cast": "Sophie Okonedo, David Oyelowo, India Amarteifio, Ayo Edebiri",
-      "notes": "",
-      "youtube_trailer_id": "sJAqmdXaM8U"
     },
     {
       "tmdb_id": 1649403,
@@ -310,7 +297,7 @@
       "studio": "Warner Bros.",
       "budget_usd": 5500000,
       "release_type": "limited",
-      "genre": "Drama / Thriller",
+      "genre": "Drama / Horror / Thriller",
       "cast": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini, Valeria Bruni Tedeschi",
       "notes": "",
       "youtube_trailer_id": "DC8LYmFn3TY"
@@ -342,6 +329,19 @@
       "youtube_trailer_id": "Wb8Tq_HD4E8"
     },
     {
+      "tmdb_id": 1630464,
+      "date": "2026-12-18",
+      "title": "Clarissa",
+      "director": "Chuko Esiri, Arie Esiri",
+      "studio": "Neon",
+      "budget_usd": 5000000,
+      "release_type": "limited",
+      "genre": "Drama",
+      "cast": "Sophie Okonedo, David Oyelowo, India Amarteifio, Ayo Edebiri",
+      "notes": "",
+      "youtube_trailer_id": "sJAqmdXaM8U"
+    },
+    {
       "tmdb_id": 1170608,
       "date": "2026-12-18",
       "title": "Dune: Part Three",
@@ -366,6 +366,19 @@
       "cast": "Colas Quignard, Antonia Buresi, Mitia Capellier-Audat, Suzanne Gerin",
       "notes": "",
       "youtube_trailer_id": "5yY6V9MbEoE"
+    },
+    {
+      "tmdb_id": 1692422,
+      "date": "2026-12-18",
+      "title": "The Watcher",
+      "director": "Michele Fiascaris",
+      "studio": "Focus Features",
+      "budget_usd": 2000000,
+      "release_type": "limited",
+      "genre": "Drama / Thriller / Mystery",
+      "cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy, Youssef Kerkour",
+      "notes": "",
+      "youtube_trailer_id": "P4A9U-Tejc4"
     },
     {
       "tmdb_id": 1616135,
@@ -402,7 +415,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Adventure / Animation / Comedy / Family",
-      "cast": "Jason Sudeikis, Josh Gad, Danny McBride, Rachel Bloom",
+      "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers",
       "notes": "One big angry family.",
       "youtube_trailer_id": "FjYzudbOzlY"
     },
@@ -464,9 +477,9 @@
       "title": "Werwulf",
       "director": "Robert Eggers",
       "studio": "Focus Features",
-      "budget_usd": null,
+      "budget_usd": 25000000,
       "release_type": "wide",
-      "genre": "Fantasy / Horror",
+      "genre": "Horror",
       "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Vidal Arzoni",
       "notes": "Every nightmare has a beginning.",
       "youtube_trailer_id": "CL1EFACsWag"

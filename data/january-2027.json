@@ -1,6 +1,6 @@
 {
   "month": "January 2027",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -238,6 +238,19 @@
       "youtube_trailer_id": null
     },
     {
+      "tmdb_id": 1630464,
+      "date": "2027-01-22",
+      "title": "Clarissa",
+      "director": "Chuko Esiri, Arie Esiri",
+      "studio": "Neon",
+      "budget_usd": 5000000,
+      "release_type": "wide",
+      "genre": "Drama",
+      "cast": "Sophie Okonedo, David Oyelowo, India Amarteifio, Ayo Edebiri",
+      "notes": "",
+      "youtube_trailer_id": "sJAqmdXaM8U"
+    },
+    {
       "tmdb_id": 1736335,
       "date": "2027-01-22",
       "title": "Gods Don't Give Gifts",
@@ -365,7 +378,7 @@
       "genre": "Animation / Fantasy / Drama",
       "cast": "Haruka Tomatsu, Kana Hanazawa, Yusuke Kobayashi, Shohei Kajikawa",
       "notes": "",
-      "youtube_trailer_id": "bkvGGVHT08M"
+      "youtube_trailer_id": "r0YiGg2e15Q"
     }
   ]
 }

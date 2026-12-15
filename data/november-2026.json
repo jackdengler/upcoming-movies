@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -176,14 +176,14 @@
       "tmdb_id": 1241052,
       "date": "2026-11-06",
       "title": "Mouse",
-      "director": "Alex Thompson, Kelly O'Sullivan",
+      "director": "Kelly O'Sullivan, Alex Thompson",
       "studio": "IFC Films",
       "budget_usd": 3000000,
       "release_type": "limited",
       "genre": "Drama / Comedy",
       "cast": "Sophie Okonedo, Katherine Mallen Kupferer, Chloe Coleman, David Hyde Pierce",
       "notes": "",
-      "youtube_trailer_id": "sfvh4VZsFuY"
+      "youtube_trailer_id": "pk6UusrLwaM"
     },
     {
       "tmdb_id": 1595210,
@@ -338,7 +338,7 @@
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Sylvia Hoeks, Holly Hunter, Mark Duplass, Nicholas Hamilton",
-      "notes": "The final days of Anna Nicole Smith.",
+      "notes": "Everyone was watching. No one was seeing.",
       "youtube_trailer_id": "tsDfE5toccI"
     },
     {
@@ -611,7 +611,7 @@
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Virginie Efira, Tao Okamoto, Kyōzō Nagatsuka, Kodai Kurosaki",
-      "notes": "One night. Two strangers. A lifetime of questions.",
+      "notes": "",
       "youtube_trailer_id": "2AxtdPvDojA"
     },
     {
@@ -700,7 +700,7 @@
       "studio": "Netflix",
       "budget_usd": 7000000,
       "release_type": "limited",
-      "genre": "Animation / Romance / Drama",
+      "genre": "Animation / Drama / Romance",
       "cast": "Rio Vega, Lyna Khoudri, Paul Kircher, Birane Ba",
       "notes": "Like a storm, grief comes in waves.",
       "youtube_trailer_id": "pzg0OkKku2M"

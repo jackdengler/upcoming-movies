@@ -1,13 +1,13 @@
 {
   "month": "September 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
       "tmdb_id": 1101412,
       "date": "2026-09-02",
       "title": "Fall 2: Deadpoint",
-      "director": "Peter Spierig, Michael Spierig",
+      "director": "Michael Spierig, Peter Spierig",
       "studio": "Lionsgate",
       "budget_usd": 3000000,
       "release_type": "wide",
@@ -89,10 +89,10 @@
       "studio": "Grasshopper Film",
       "budget_usd": 55000,
       "release_type": "limited",
-      "genre": "Mystery / Science Fiction / Thriller",
+      "genre": "Mystery / Thriller / Science Fiction",
       "cast": "Anne Laure Sellier, Nicholas Tebben, Nicole Dombrowski Risser, Alex Kolodkin",
       "notes": "",
-      "youtube_trailer_id": "KPt2iZg7M50"
+      "youtube_trailer_id": "9fEpUHdhUwM"
     },
     {
       "tmdb_id": 1452267,
@@ -160,17 +160,17 @@
       "youtube_trailer_id": "oBDbYCAGd6s"
     },
     {
-      "tmdb_id": null,
+      "tmdb_id": 1631540,
       "date": "2026-09-04",
       "title": "Occupational Hazard: The First Coral Reefers",
-      "director": "—",
+      "director": "John H. Cunningham",
       "studio": "Evan Saxon Productions",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Documentary / &middot; / Music",
-      "cast": "Roger Bartlett, Jeff Bridges, Jimmy Buffett, Kenny Chesney",
+      "genre": "Documentary / Music",
+      "cast": "Jeff Bridges, Kenny Chesney, Mac McAnally, Keith Sykes",
       "notes": "",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "GZSSBPhb9Dw"
     },
     {
       "tmdb_id": 1284046,
@@ -519,7 +519,7 @@
       "budget_usd": 75000000,
       "release_type": "wide",
       "genre": "Horror / Science Fiction / Adventure",
-      "cast": "Austin Abrams, Paul Walter Hauser, Kali Reis, Zach Cherry",
+      "cast": "Austin Abrams, Zach Cherry, Kali Reis, Paul Walter Hauser",
       "notes": "A new era of evil.",
       "youtube_trailer_id": "mNd1gb19A-c"
     },

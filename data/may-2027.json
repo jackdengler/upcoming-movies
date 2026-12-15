@@ -1,6 +1,6 @@
 {
   "month": "May 2027",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -69,17 +69,17 @@
       "youtube_trailer_id": "3FgM-5gtMC4"
     },
     {
-      "tmdb_id": 1273739,
+      "tmdb_id": 1458319,
       "date": "2027-05-21",
-      "title": "The Catch",
-      "director": "Dave McCary",
+      "title": "How to Train Your Dragon 2",
+      "director": "Dean DeBlois",
       "studio": "Universal Pictures",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Comedy / Romance",
-      "cast": "Emma Stone, Chris Pine, Ashley Padilla, Druski",
-      "notes": "",
-      "youtube_trailer_id": null
+      "genre": "Fantasy / Family / Action / Adventure",
+      "cast": "Mason Thames, Nico Parker, Cate Blanchett, Gerard Butler",
+      "notes": "New worlds, new dragons.",
+      "youtube_trailer_id": "M34P44nuRRc"
     },
     {
       "tmdb_id": 1417668,

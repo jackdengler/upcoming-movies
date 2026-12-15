@@ -1,6 +1,6 @@
 {
   "month": "October 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -293,7 +293,7 @@
       "tmdb_id": 1308980,
       "date": "2026-10-09",
       "title": "Falling",
-      "director": "James Krisel, Colin Krisel",
+      "director": "Colin Krisel, James Krisel",
       "studio": "Brainstorm Media",
       "budget_usd": null,
       "release_type": "limited",
@@ -973,7 +973,7 @@
       "studio": "—",
       "budget_usd": 100000000,
       "release_type": "wide",
-      "genre": "Animation / Adventure / Fantasy",
+      "genre": "Animation / Fantasy / Adventure",
       "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali",
       "notes": "How far would you go for those you love?",
       "youtube_trailer_id": "bJQGtSeLPII"

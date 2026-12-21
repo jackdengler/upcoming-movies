@@ -1,6 +1,6 @@
 {
   "month": "April 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -13,8 +13,8 @@
       "release_type": "wide",
       "genre": "Horror",
       "cast": "Will Harrison, Jessica Sula, Jordan Gonzalez, James Urbaniak",
-      "notes": "Welcome home.",
-      "youtube_trailer_id": "LSbb6I2b8RA"
+      "notes": "Watch your nightmares come true.",
+      "youtube_trailer_id": "UYVF-4ZTXFw"
     },
     {
       "tmdb_id": 1479429,
@@ -38,7 +38,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Adventure / &middot; / Animation / &middot; / Family",
-      "cast": "James Arnold Taylor, Jess Harnell, Roger L. Jackson, Rodney Saulsberry",
+      "cast": "Jess Harnell, James Arnold Taylor, Roger L. Jackson, Rodney Saulsberry",
       "notes": "",
       "youtube_trailer_id": null
     },
@@ -82,6 +82,19 @@
       "youtube_trailer_id": "iBNCM8V7_bU"
     },
     {
+      "tmdb_id": 1517860,
+      "date": "2027-04-16",
+      "title": "Hotel Hotel Hotel Hotel",
+      "director": "Michael Shanks",
+      "studio": "A24",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Science Fiction / Mystery / Thriller",
+      "cast": "Daniel Kaluuya, Adam McKay",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
       "tmdb_id": 1381087,
       "date": "2027-04-16",
       "title": "Monitor",
@@ -91,6 +104,19 @@
       "release_type": "wide",
       "genre": "Horror / Mystery",
       "cast": "Brittany O'Grady, Taz Skylar, Viveik Kalra, Ines Asserson",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1635108,
+      "date": "2027-04-16",
+      "title": "They Know",
+      "director": "Bill Hader",
+      "studio": "Black Bear",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Horror / Mystery / Comedy",
+      "cast": "Bill Hader, Linda Cardellini, Lilou Lang, Lorelei Olivia Mote",
       "notes": "",
       "youtube_trailer_id": null
     },

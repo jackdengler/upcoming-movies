@@ -1,6 +1,6 @@
 {
   "month": "November 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -38,7 +38,20 @@
       "budget_usd": 200000000,
       "release_type": "wide",
       "genre": "Adventure",
-      "cast": "Owen Cooper, Hugh Jackman, Hugh Grant",
+      "cast": "Owen Cooper, Hugh Jackman, Hugh Grant, Joseph Fiennes",
+      "notes": "",
+      "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1543467,
+      "date": "2027-11-12",
+      "title": "Lizard Music",
+      "director": "Benny Safdie",
+      "studio": "Amazon MGM Studios",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Adventure / Family / Fantasy / Music",
+      "cast": "Theo Clark Leber, Dwayne Johnson, Regina Hall, Alicia Silverstone",
       "notes": "",
       "youtube_trailer_id": null
     },

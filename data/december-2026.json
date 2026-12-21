@@ -1,6 +1,6 @@
 {
   "month": "December 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -35,7 +35,7 @@
       "title": "Elsinore",
       "director": "Simon Stone",
       "studio": "Focus Features",
-      "budget_usd": null,
+      "budget_usd": 18500000,
       "release_type": "wide",
       "genre": "Drama",
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn",
@@ -52,8 +52,8 @@
       "release_type": "limited",
       "genre": "Romance / Fantasy",
       "cast": "Naomi Scott, Kit Harington, Sonoya Mizuno, Jay Lycurgo",
-      "notes": "Find your way back",
-      "youtube_trailer_id": "2iIBYPng3uI"
+      "notes": "Find your way back.",
+      "youtube_trailer_id": "w9whSiEJCFs"
     },
     {
       "tmdb_id": 1129104,
@@ -152,7 +152,7 @@
       "title": "Tender Loving Care",
       "director": "Mike Leigh",
       "studio": "Bleecker Street Media",
-      "budget_usd": null,
+      "budget_usd": 3000000,
       "release_type": "wide",
       "genre": "Drama / Comedy",
       "cast": "Marion Bailey, Paul Jesson, Kate O'Flynn, Alice Bailey Johnson",
@@ -232,7 +232,7 @@
       "studio": "Netflix",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Drama / History",
+      "genre": "History / Drama",
       "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison",
       "notes": "They broke the news.",
       "youtube_trailer_id": "-IK_cCkRqfU"
@@ -258,7 +258,7 @@
       "studio": "MUBI",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Drama / History / War",
+      "genre": "Drama",
       "cast": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek",
       "notes": "",
       "youtube_trailer_id": "KrmkNoxS6t4"
@@ -269,7 +269,7 @@
       "title": "The Debut",
       "director": "Jesse Eisenberg",
       "studio": "A24",
-      "budget_usd": null,
+      "budget_usd": 12000000,
       "release_type": "limited",
       "genre": "Music / Comedy / Drama",
       "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan",
@@ -297,7 +297,7 @@
       "studio": "Warner Bros.",
       "budget_usd": 5500000,
       "release_type": "limited",
-      "genre": "Drama / Horror / Thriller",
+      "genre": "Drama / Thriller",
       "cast": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini, Valeria Bruni Tedeschi",
       "notes": "",
       "youtube_trailer_id": "DC8LYmFn3TY"
@@ -321,7 +321,7 @@
       "title": "Avengers: Doomsday",
       "director": "Joe Russo, Anthony Russo",
       "studio": "Walt Disney Studios Motion Pictures",
-      "budget_usd": 350000000,
+      "budget_usd": 400000000,
       "release_type": "wide",
       "genre": "Science Fiction / Action / Adventure",
       "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal",
@@ -347,9 +347,9 @@
       "title": "Dune: Part Three",
       "director": "Denis Villeneuve",
       "studio": "Warner Bros.",
-      "budget_usd": 200000000,
+      "budget_usd": 270000000,
       "release_type": "wide",
-      "genre": "Science Fiction / Adventure",
+      "genre": "Science Fiction / Drama / Action",
       "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh",
       "notes": "The epic conclusion.",
       "youtube_trailer_id": "uJqaGLmZpGo"
@@ -378,7 +378,7 @@
       "genre": "Drama / Thriller / Mystery",
       "cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy, Youssef Kerkour",
       "notes": "",
-      "youtube_trailer_id": "P4A9U-Tejc4"
+      "youtube_trailer_id": "SAhwKKe6M98"
     },
     {
       "tmdb_id": 1616135,
@@ -414,7 +414,7 @@
       "studio": "Paramount Pictures",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Adventure / Animation / Comedy / Family",
+      "genre": "Adventure / Animation / Comedy / Family / Science Fiction",
       "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers",
       "notes": "One big angry family.",
       "youtube_trailer_id": "FjYzudbOzlY"
@@ -427,9 +427,9 @@
       "studio": "Neon",
       "budget_usd": 40000000,
       "release_type": "limited",
-      "genre": "History / Drama / Comedy",
+      "genre": "Drama / Comedy",
       "cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman, Cooper Koch",
-      "notes": "Save. Delete.",
+      "notes": "Trust us.",
       "youtube_trailer_id": "kHU6xA3l_Fw"
     },
     {
@@ -456,7 +456,7 @@
       "genre": "Adventure / Comedy / Fantasy",
       "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan",
       "notes": "Two worlds collide. One final game.",
-      "youtube_trailer_id": "nIw1O3zvOfE"
+      "youtube_trailer_id": "SLiWA0DIMQw"
     },
     {
       "tmdb_id": 1372443,
@@ -469,7 +469,7 @@
       "genre": "Drama",
       "cast": "David Corenswet, Isabel May, Michael Shannon, David Krumholtz",
       "notes": "He will change the way you see the world.",
-      "youtube_trailer_id": "5DddMUVQ5xQ"
+      "youtube_trailer_id": "JekP9UleNaQ"
     },
     {
       "tmdb_id": 1421903,

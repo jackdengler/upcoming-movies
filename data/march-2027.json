@@ -1,6 +1,6 @@
 {
   "month": "March 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -24,7 +24,7 @@
       "studio": "Walt Disney Studios Motion Pictures",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Animation / Family / Comedy",
+      "genre": "Animation / Family / Comedy / Romance",
       "cast": "Ellen DeGeneres, Albert Brooks",
       "notes": "",
       "youtube_trailer_id": null
@@ -53,7 +53,7 @@
       "genre": "Music",
       "cast": "Dominic West, Alexander Dreymon, Ludwig Trepte, Ed Speleers",
       "notes": "",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "NLAcrQqIdkw"
     },
     {
       "tmdb_id": 1487395,
@@ -65,7 +65,7 @@
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Jonathan Roumie, Shahar Isaac, Elizabeth Tabish, Erick Avari",
-      "notes": "The defining chapter of the global phenomenon.",
+      "notes": "He chose.",
       "youtube_trailer_id": "yWpmfOdYNDE"
     },
     {
@@ -79,7 +79,20 @@
       "genre": "Horror",
       "cast": "Scarlett Johansson, Sasha Calle, Chiwetel Ejiofor, John Leguizamo",
       "notes": "Darkness must be hunted.",
-      "youtube_trailer_id": "iIEYfH-jg1Y"
+      "youtube_trailer_id": "G13U9iQGa0g"
+    },
+    {
+      "tmdb_id": 1175842,
+      "date": "2027-03-19",
+      "title": "Momo",
+      "director": "Christian Ditter",
+      "studio": "Blue Fox Entertainment",
+      "budget_usd": null,
+      "release_type": "wide",
+      "genre": "Family / Fantasy / Adventure",
+      "cast": "Alexa Goodall, Martin Freeman, Laura Haddock, Araloyin Oshunremi",
+      "notes": "",
+      "youtube_trailer_id": "0Nb1rtCgnwM"
     },
     {
       "tmdb_id": 1401586,

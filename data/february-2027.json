@@ -1,6 +1,6 @@
 {
   "month": "February 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -27,7 +27,7 @@
       "genre": "Action / Thriller",
       "cast": "Teo Yoo, Isabel May, Cynthia Erivo, Takehiro Hira",
       "notes": "The new world runs on old sins.",
-      "youtube_trailer_id": "jQHoAsDcjVU"
+      "youtube_trailer_id": "kFaq56Xp_Z8"
     },
     {
       "tmdb_id": 1425859,
@@ -115,10 +115,23 @@
       "studio": "Netflix",
       "budget_usd": 250000000,
       "release_type": "wide",
-      "genre": "Fantasy / Adventure / Family",
+      "genre": "Action / Fantasy / Family",
       "cast": "David McKenna, Beatrice Campbell, Daniel Craig, Carey Mulligan",
-      "notes": "A universe begins.",
-      "youtube_trailer_id": "gDJ-ini7fF0"
+      "notes": "Look beyond what you can see.",
+      "youtube_trailer_id": "rUDxKRL2MPU"
+    },
+    {
+      "tmdb_id": 1662715,
+      "date": "2027-02-12",
+      "title": "That's Her",
+      "director": "Nina Lee",
+      "studio": "—",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Romance / Comedy",
+      "cast": "Kountry Wayne, Coco Jones, Emmy Raver-Lampman, Loretta Devine",
+      "notes": "",
+      "youtube_trailer_id": "7Fre6PKBHgA"
     },
     {
       "tmdb_id": 1290000,
@@ -157,7 +170,20 @@
       "genre": "Drama",
       "cast": "Katy Correa, D’Johé Kouadio, Samir Guesmi, Mike Etienne",
       "notes": "",
-      "youtube_trailer_id": "TQwKj4ZfQek"
+      "youtube_trailer_id": "WRPQEHBacfs"
+    },
+    {
+      "tmdb_id": 1479852,
+      "date": "2027-02-19",
+      "title": "Run Amok",
+      "director": "NB Mager",
+      "studio": "Greenwich Entertainment",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Comedy / Drama",
+      "cast": "Alyssa Marvin, Patrick Wilson, Margaret Cho, Elizabeth Marvel",
+      "notes": "",
+      "youtube_trailer_id": "k8P6DuEQyxA"
     },
     {
       "tmdb_id": 1472837,

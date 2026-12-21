@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -113,7 +113,7 @@
       "title": "Club Kid",
       "director": "Jordan Firstman",
       "studio": "A24",
-      "budget_usd": null,
+      "budget_usd": 5000000,
       "release_type": "limited",
       "genre": "Comedy / Drama",
       "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva",
@@ -154,7 +154,7 @@
       "studio": "Dekanalog",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Adventure / Drama",
+      "genre": "Adventure / Comedy / Drama / Thriller",
       "cast": "Yannis Kokiasmenos, Maria Diakopanagiotou, Argyris Pandazaras, Antonis Kafetzopoulos",
       "notes": "",
       "youtube_trailer_id": "Zd9CGEUsIFA"
@@ -176,7 +176,7 @@
       "tmdb_id": 1241052,
       "date": "2026-11-06",
       "title": "Mouse",
-      "director": "Kelly O'Sullivan, Alex Thompson",
+      "director": "Alex Thompson, Kelly O'Sullivan",
       "studio": "IFC Films",
       "budget_usd": 3000000,
       "release_type": "limited",
@@ -233,7 +233,7 @@
       "budget_usd": 15000000,
       "release_type": "wide",
       "genre": "Comedy / Crime / Thriller",
-      "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo",
+      "cast": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo",
       "notes": "Sometimes you've got to do a terrible thing for the greater good.",
       "youtube_trailer_id": "kqxuamKxRTo"
     },
@@ -480,7 +480,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Documentary / Animation",
-      "cast": "Vladyslav Buriak, Pope Francis, Saad Kassis-Mohamed, Roman Oleksiv",
+      "cast": "Vladyslav Buriak, Pope Francis, Roman Oleksiv, Oleksandra Paskal",
       "notes": "A story of innocence and resilience in the shadow of war.",
       "youtube_trailer_id": null
     },
@@ -516,7 +516,7 @@
       "title": "Elsinore",
       "director": "Simon Stone",
       "studio": "Focus Features",
-      "budget_usd": null,
+      "budget_usd": 18500000,
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn",
@@ -607,7 +607,7 @@
       "title": "All of a Sudden",
       "director": "Ryusuke Hamaguchi",
       "studio": "Neon",
-      "budget_usd": null,
+      "budget_usd": 7000000,
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Virginie Efira, Tao Okamoto, Kyōzō Nagatsuka, Kodai Kurosaki",

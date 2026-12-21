@@ -1,13 +1,13 @@
 {
   "month": "September 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
       "tmdb_id": 1101412,
       "date": "2026-09-02",
       "title": "Fall 2: Deadpoint",
-      "director": "Michael Spierig, Peter Spierig",
+      "director": "Peter Spierig, Michael Spierig",
       "studio": "Lionsgate",
       "budget_usd": 3000000,
       "release_type": "wide",
@@ -89,7 +89,7 @@
       "studio": "Grasshopper Film",
       "budget_usd": 55000,
       "release_type": "limited",
-      "genre": "Mystery / Thriller / Science Fiction",
+      "genre": "Mystery / Science Fiction / Horror",
       "cast": "Anne Laure Sellier, Nicholas Tebben, Nicole Dombrowski Risser, Alex Kolodkin",
       "notes": "",
       "youtube_trailer_id": "9fEpUHdhUwM"
@@ -350,7 +350,7 @@
       "budget_usd": 75000000,
       "release_type": "wide",
       "genre": "Romance / Fantasy / Comedy",
-      "cast": "Sandra Bullock, Nicole Kidman, Dianne Wiest, Stockard Channing",
+      "cast": "Sandra Bullock, Nicole Kidman, Joey King, Maisie Williams",
       "notes": "Everything you've witched for.",
       "youtube_trailer_id": "5T3wi3NXjnw"
     },
@@ -867,9 +867,9 @@
       "title": "Your Mother Your Mother Your Mother",
       "director": "Bassam Tariq",
       "studio": "Orion Pictures",
-      "budget_usd": 10000000,
+      "budget_usd": 4000000,
       "release_type": "limited",
-      "genre": "Drama / Crime / Thriller",
+      "genre": "Crime / Thriller",
       "cast": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali",
       "notes": "To be a parent is to be at war.",
       "youtube_trailer_id": "uEcoV-ngH38"

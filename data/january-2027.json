@@ -1,6 +1,6 @@
 {
   "month": "January 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -43,19 +43,6 @@
       "youtube_trailer_id": "0z9o6EP6wvw"
     },
     {
-      "tmdb_id": 1479852,
-      "date": "2027-01-01",
-      "title": "Run Amok",
-      "director": "NB Mager",
-      "studio": "Greenwich Entertainment",
-      "budget_usd": null,
-      "release_type": "limited",
-      "genre": "Comedy / Drama",
-      "cast": "Alyssa Marvin, Patrick Wilson, Margaret Cho, Elizabeth Marvel",
-      "notes": "",
-      "youtube_trailer_id": "rgLc1tlyMAw"
-    },
-    {
       "tmdb_id": 1492198,
       "date": "2027-01-08",
       "title": "Artificial",
@@ -63,9 +50,9 @@
       "studio": "Neon",
       "budget_usd": 40000000,
       "release_type": "wide",
-      "genre": "History / Drama / Comedy",
+      "genre": "Drama / Comedy",
       "cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman, Cooper Koch",
-      "notes": "Save. Delete.",
+      "notes": "Trust us.",
       "youtube_trailer_id": "kHU6xA3l_Fw"
     },
     {
@@ -258,7 +245,7 @@
       "studio": "—",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Science Fiction / Animation",
+      "genre": "Animation / Science Fiction / Thriller",
       "cast": "Mark Lewis, Mike Majlak, Sam Dale, Sam Dale",
       "notes": "When do we stop being human.",
       "youtube_trailer_id": "1G5LArU7tmE"
@@ -273,7 +260,7 @@
       "release_type": "wide",
       "genre": "Crime / Thriller / Drama",
       "cast": "Nicolas Cage, Bill Skarsgård, Laura Harrier, Sylvia Hoeks",
-      "notes": "",
+      "notes": "When arms dealers go to war, there's no shortage of ammunition.",
       "youtube_trailer_id": "Bk4i7i-HsVk"
     },
     {
@@ -300,7 +287,7 @@
       "genre": "Horror / Thriller",
       "cast": "Rob Lowe, Crispin Glover, Roselyn Sánchez, Rafael de Belligny",
       "notes": "Rule #2: Don't tell anyone about Tommy.",
-      "youtube_trailer_id": "GswlzDxeC1g"
+      "youtube_trailer_id": "6OL2BW2TZzQ"
     },
     {
       "tmdb_id": 1451238,
@@ -379,6 +366,19 @@
       "cast": "Haruka Tomatsu, Kana Hanazawa, Yusuke Kobayashi, Shohei Kajikawa",
       "notes": "",
       "youtube_trailer_id": "r0YiGg2e15Q"
+    },
+    {
+      "tmdb_id": 1211005,
+      "date": "2027-01-30",
+      "title": "Vindicta",
+      "director": "Dominik Sedlar",
+      "studio": "Well Go USA Entertainment",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Thriller / War / Drama",
+      "cast": "Devon Ross, Jack Bandeira, Pip Torrens, Anna Madeley",
+      "notes": "Desire is Her Desguise",
+      "youtube_trailer_id": "CHf3OyB2q1I"
     }
   ]
 }

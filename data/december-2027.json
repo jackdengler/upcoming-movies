@@ -1,6 +1,6 @@
 {
   "month": "December 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -20,7 +20,7 @@
       "tmdb_id": 1003598,
       "date": "2027-12-17",
       "title": "Avengers: Secret Wars",
-      "director": "Anthony Russo, Joe Russo",
+      "director": "Joe Russo, Anthony Russo",
       "studio": "Walt Disney Studios Motion Pictures",
       "budget_usd": null,
       "release_type": "wide",
@@ -40,7 +40,7 @@
       "genre": "Thriller / Mystery",
       "cast": "Sydney Sweeney, Kirsten Dunst, Michele Morrone, Paul Anthony Kelly",
       "notes": "",
-      "youtube_trailer_id": "NMQ_1XKgXT4"
+      "youtube_trailer_id": "VBByCbeNsuo"
     },
     {
       "tmdb_id": 1090869,
@@ -90,7 +90,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Comedy / &middot; / Romance",
-      "cast": "Kieran Culkin, Beverly D'Angelo, Owen Wilson, Jude Law",
+      "cast": "Beverly D'Angelo, Kieran Culkin, Owen Wilson, Jude Law",
       "notes": "",
       "youtube_trailer_id": null
     }

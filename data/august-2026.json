@@ -1,6 +1,6 @@
 {
   "month": "August 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -376,7 +376,7 @@
       "budget_usd": 6500000,
       "release_type": "limited",
       "genre": "Drama / History",
-      "cast": "Idan Weiss, Peter Kurth, Katharina Stark, Sebastian Schwarz",
+      "cast": "Idan Weiss, Peter Kurth, Jenovéfa Boková, Ivan Trojan",
       "notes": "",
       "youtube_trailer_id": "WFPrlEa294Q"
     },
@@ -506,7 +506,7 @@
       "budget_usd": 10000000,
       "release_type": "wide",
       "genre": "Comedy / Horror / Romance",
-      "cast": "Hannah Einbinder, Gillian Anderson, Amanda Fix, Quintessa Swindell",
+      "cast": "Hannah Einbinder, Gillian Anderson, Amanda Fix, Arthur Conti",
       "notes": "Blood. Lust.",
       "youtube_trailer_id": "j9TsiTgYZGw"
     },
@@ -519,7 +519,7 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Adventure / Family / Fantasy",
-      "cast": "Billie Gadsdon, Nicola Coughlan, Delilah Bennett-Cardy, Phoenix Laroche",
+      "cast": "Billie Gadsdon, Delilah Bennett-Cardy, Phoenix Laroche, Andrew Garfield",
       "notes": "",
       "youtube_trailer_id": "PAUEwUhAjzg"
     },

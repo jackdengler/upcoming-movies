@@ -1,29 +1,70 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Per-theater scrapers",
   "sources": [
     {
       "id": "new-beverly",
-      "count": 17,
+      "count": 4,
       "status": "ok"
     },
     {
       "id": "american-cinematheque",
-      "count": 87,
-      "status": "ok"
+      "count": 92,
+      "status": "ok",
+      "unrouted_count": 1,
+      "unrouted_sample": {
+        "title": "PROJECT HAIL MARY in IMAX",
+        "event_start_date": "20270106",
+        "event_location": [
+          349
+        ],
+        "event_card_excerpt": "<p>California Science Center | <em>Introduction by voice actor and puppeteer James Ortiz (rocky)</em></p><p><em>Free concessions and parking + Post-screening reception courtesy of Amazon MGM Studios</em></p>",
+        "url": "https://www.americancinematheque.com/now-showing/project-hail-mary-in-imax-01-06-2027/",
+        "keys": [
+          "id",
+          "title",
+          "author",
+          "excerpt",
+          "content",
+          "tags",
+          "url",
+          "post_type",
+          "related_series",
+          "event_access_type",
+          "event_category",
+          "event_country",
+          "event_decade",
+          "event_format",
+          "event_location",
+          "event_type",
+          "event_start_date_unix",
+          "event_start_date",
+          "event_end_date_unix",
+          "event_end_date",
+          "event_start_time",
+          "event_end_time",
+          "event_card_image",
+          "event_card_image_url",
+          "event_card_excerpt",
+          "has_event_start_date_unix",
+          "has_event_end_date_unix",
+          "objectID",
+          "_highlightResult"
+        ]
+      }
     },
     {
       "id": "nuart",
       "count": 0,
       "status": "ok",
-      "sample_url": "https://www.landmarktheatres.com/api/gatsby-source-boxofficeapi/scheduledMovies?theaterId=X00CW",
-      "sample_bytes": 587,
-      "sample": "{\"movieIds\":{\"titleAsc\":[\"27442\",\"135\",\"226\",\"313\",\"55142\",\"1000051707\"],\"releaseAsc\":[\"226\",\"27442\",\"135\",\"313\",\"55142\",\"1000051707\"],\"releaseDesc\":[\"1000051707\",\"55142\",\"313\",\"135\",\"27442\",\"226\"]},\"scheduledDays\":{\"135\":[\"2027-01-15\"],\"226\":[\"2027-01-01\"],\"313\":[\"2026-12-19\",\"2027-01-02\",\"2027-01-09\",\"2027-01-16\"],\"27442\":[\"2027-01-08\"],\"55142\":[\"2026-12-25\"],\"1000051707\":[\"2026-12-20\",\"2026-12-21\",\"2026-12-22\",\"2026-12-23\",\"2026-12-24\"]},\"releaseDates\":{\"135\":\"1975-01-01\",\"226\":\"1962-06-13\",\"313\":\"1975-09-25\",\"27442\":\"1968-04-03\",\"55142\":\"2004-01-16\",\"1000051707\":\"2026-10-16\"}}"
+      "sample_url": "https://www.landmarktheatres.com/api/gatsby-source-boxofficeapi/schedule?from=2026-12-28T03%3A00%3A00&to=2027-02-26T03%3A00%3A00&theaters=%7B%22id%22%3A%22X00CW%22%2C%22timeZone%22%3A%22America%2FLos_Angeles%22%7D",
+      "sample_bytes": 16953,
+      "sample": "{\"X00CW\":{\"schedule\":{\"135\":{\"2027-01-15\":[{\"id\":\"135-2027-01-15 22:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.2k,Screen.Accessibility.HearingImpaired\",\"startsAt\":\"2027-01-15T22:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.2k\",\"Screen.Accessibility.HearingImpaired\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/7cf28ede-c143-5652-bcdb-9b0c08839347\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}]},\"226\":{\"2027-01-01\":[{\"id\":\"226-2027-01-01 22:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired\",\"startsAt\":\"2027-01-01T22:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/7bdc9fb7-cf9c-55ab-b8fc-3229a3b47682\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}]},\"313\":{\"2027-01-02\":[{\"id\":\"313-2027-01-02 23:00:00-Auditorium.Comfort.GeneralSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-02T23:00:00\",\"tags\":[\"Auditorium.Comfort.GeneralSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/e8cd059f-8bbc-582b-8a59-b513734dc641\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":7},\"screen\":{\"name\":\"Screen One\"},\"nextShowtimes\":[]},{\"id\":\"313-2027-01-02 23:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-02T23:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/d6010d4b-4925-5a39-b9d5-eaafbccf818d\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":8},\"screen\":{\"name\":\"Theatre 1\"},\"nextShowtimes\":[]}],\"2027-01-09\":[{\"id\":\"313-2027-01-09 23:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-09T23:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/ad10601f-5960-580e-827b-a236b36b1146\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":8},\"screen\":{\"name\":\"Theatre 1\"},\"nextShowtimes\":[]},{\"id\":\"313-2027-01-09 23:00:00-Auditorium.Comfort.GeneralSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-09T23:00:00\",\"tags\":[\"Auditorium.Comfort.GeneralSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/4c8f4ded-84fd-5522-9f75-87f03593625f\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":5},\"screen\":{\"name\":\"Screen One\"},\"nextShowtimes\":[]}],\"2027-01-16\":[{\"id\":\"313-2027-01-16 23:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-16T23:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/ffddc42e-2240-5e16-9672-2cc5943898b3\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":6},\"screen\":{\"name\":\"Theatre 1\"},\"nextShowtimes\":[]},{\"id\":\"313-2027-01-16 23:00:00-Auditorium.Comfort.GeneralSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-16T23:00:00\",\"tags\":[\"Auditorium.Comfort.GeneralSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/89064a56-585c-5249-a371-a97ef5c25c61\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"Screen One\"},\"nextShowtimes\":[]}],\"2027-01-23\":[{\"id\":\"313-2027-01-23 23:00:00-Auditorium.Comfort.GeneralSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-23T23:00:00\",\"tags\":[\"Auditorium.Comfort.GeneralSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/b78197af-4442-545f-a590-80e3b948010c\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"Screen One\"},\"nextShowtimes\":[]},{\"id\":\"313-2027-01-23 23:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Event.SpecialEngagement,Showtime.Restriction.NoPasses\",\"startsAt\":\"2027-01-23T23:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/b1fa443c-1c57-55c4-9b57-bf850ca6ec5e\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"Theatre 1\"},\"nextShowtimes\":[]}]},\"863\":{\"2027-01-22\":[{\"id\":\"863-2027-01-22 22:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired\",\"startsAt\":\"2027-01-22T22:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/f6e114b5-3583-5a52-83f5-7ff2dbc323d6\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}]},\"27442\":{\"2027-01-08\":[{\"id\":\"27442-2027-01-08 22:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Scope,Screen.Accessibility.HearingImpaired\",\"startsAt\":\"2027-01-08T22:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Scope\",\"Screen.Accessibility.HearingImpaired\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/f52d0dd3-f550-586d-b308-551b95c6f925\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}]},\"1000051707\":{\"2026-12-28\":[{\"id\":\"1000051707-2026-12-28 12:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-28T12:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/795d37bf-aa40-54b1-9acf-ad900eb6040e\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":5},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-28 15:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-28T15:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/1fe8a749-a2f1-5842-b489-e6899544df4c\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-28 19:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-28T19:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/2d070889-1f80-5a41-b2fa-c86ed1de28ef\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}],\"2026-12-29\":[{\"id\":\"1000051707-2026-12-29 12:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-29T12:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/60aa67d0-55ce-51a2-8734-21d3004b5633\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-29 15:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-29T15:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/e797543b-ffc7-56a6-90fe-ed1452b140e8\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":2},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-29 19:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-29T19:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/7c7b0225-7800-5dc2-b3df-42d65d1b8908\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}],\"2026-12-30\":[{\"id\":\"1000051707-2026-12-30 12:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-30T12:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/1908a867-19d8-5eec-99dc-a1201a62ec6c\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-30 15:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-30T15:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/89e2b23f-ace4-557e-94b9-395bca0399ae\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-30 19:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-30T19:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/8227c585-f39a-51ec-a21a-89205cae34bf\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}],\"2026-12-31\":[{\"id\":\"1000051707-2026-12-31 12:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-31T12:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/3676215a-17b7-547f-8be0-27003a6f3c87\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-31 15:30:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-31T15:30:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/df3c38cc-c032-5ef9-88ce-d17e77b550c2\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":1},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]},{\"id\":\"1000051707-2026-12-31 19:00:00-Auditorium.Comfort.ReservedSeating,Format.Projection.Digital,Screen.Accessibility.HearingImpaired,Showtime.Accessibility.AudioDescription,Showtime.Accessibility.ClosedCaption\",\"startsAt\":\"2026-12-31T19:00:00\",\"tags\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"],\"isExpired\":false,\"data\":{\"ticketing\":[{\"urls\":[\"https://booking.landmarktheatres.com/launch/ticketing/d22e7644-9736-5bf7-8475-ccdc61e006f8\"],\"type\":\"DESKTOP\",\"provider\":\"default\"}]},\"occupancy\":{\"rate\":0},\"screen\":{\"name\":\"1\"},\"nextShowtimes\":[]}]}},\"moviesTags\":{\"135\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.2k\",\"Screen.Accessibility.HearingImpaired\"],\"226\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\"],\"313\":[\"Auditorium.Comfort.GeneralSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Event.SpecialEngagement\",\"Showtime.Restriction.NoPasses\",\"Auditorium.Comfort.ReservedSeating\"],\"863\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\"],\"27442\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Scope\",\"Screen.Accessibility.HearingImpaired\"],\"1000051707\":[\"Auditorium.Comfort.ReservedSeating\",\"Format.Projection.Digital\",\"Screen.Accessibility.HearingImpaired\",\"Showtime.Accessibility.AudioDescription\",\"Showtime.Accessibility.ClosedCaption\"]},\"showtimesDates\":[\"2026-12-28\",\"2026-12-29\",\"2026-12-30\",\"2026-12-31\",\"2027-01-01\",\"2027-01-02\",\"2027-01-08\",\"2027-01-09\",\"2027-01-15\",\"2027-01-16\",\"2027-01-22\",\"2027-01-23\"]}}"
     },
     {
       "id": "vista",
-      "count": 67,
-      "status": "ok"
+      "count": 50,
+      "status": "failed: fetch failed"
     },
     {
       "id": "alamo-dtla",
@@ -32,12 +73,12 @@
     },
     {
       "id": "academy-museum",
-      "count": 79,
+      "count": 82,
       "status": "ok"
     },
     {
       "id": "brain-dead",
-      "count": 66,
+      "count": 60,
       "status": "ok"
     },
     {
@@ -47,8 +88,11 @@
     },
     {
       "id": "fathom",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "ok",
+      "sample_url": "https://api.fathomentertainment.com/api/events/showtimes?lat=34.0522&lng=-118.2437&eventID=1692&maxTheaters=25",
+      "sample_bytes": 1525,
+      "sample": "<ArrayOfShowDate xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://schemas.datacontract.org/2004/07/FathomEvents.Models.Fathom\"><ShowDate><Date>11/7/2027</Date><Theaters><ShowtimeTheater><Address1>1631 Triangle Dr</Address1><Address2></Address2><City>Ridgecrest</City><Country>US</Country><Distance>114.82435954903694</Distance><ExhibitorName i:nil=\"true\" /><Lat>35.64982</Lat><Lon>-117.671601</Lon><PostalCode>93555</PostalCode><Showtimes><Showtime><PurchaseURL>https://www.ridgecrestcinemas.com/</PurchaseURL><Tags xmlns:d7p1=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" /><Time>7:00 PM</Time></Showtime></Showtimes><State>CA</State><TheaterID>7291</TheaterID><TheaterName>Ridgecrest Cinemas</TheaterName><TicketProviderName>Custom</TicketProviderName></ShowtimeTheater></Theaters></ShowDate><ShowDate><Date>11/10/2027</Date><Theaters><ShowtimeTheater><Address1>1631 Triangle Dr</Address1><Address2></Address2><City>Ridgecrest</City><Country>US</Country><Distance>114.82435954903694</Distance><ExhibitorName i:nil=\"true\" /><Lat>35.64982</Lat><Lon>-117.671601</Lon><PostalCode>93555</PostalCode><Showtimes><Showtime><PurchaseURL>https://www.ridgecrestcinemas.com/</PurchaseURL><Tags xmlns:d7p1=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" /><Time>7:00 PM</Time></Showtime></Showtimes><State>CA</State><TheaterID>7291</TheaterID><TheaterName>Ridgecrest Cinemas</TheaterName><TicketProviderName>Custom</TicketProviderName></ShowtimeTheater></Theaters></ShowDate></ArrayOfShowDate>"
     }
   ],
   "theaters": [
@@ -105,788 +149,9 @@
       "name": "Brain Dead Studios",
       "address": "611 N Fairfax Ave, Los Angeles",
       "url": "https://studios.wearebraindead.com/coming-soon/"
-    },
-    {
-      "slug": "fathom-18736",
-      "name": "AMC Burbank 16",
-      "address": "125 E. Palm Ave., Burbank, CA",
-      "url": "https://www.fathomentertainment.com/"
-    },
-    {
-      "slug": "fathom-17364",
-      "name": "Universal Cinema, an AMC Theatre",
-      "address": "100 Universal City Plaza, Universal City, CA",
-      "url": "https://www.fathomentertainment.com/"
-    },
-    {
-      "slug": "fathom-17327",
-      "name": "AMC South Bay Galleria 16",
-      "address": "1815 Hawthorne Blvd., Redondo Beach, CA",
-      "url": "https://www.fathomentertainment.com/"
     }
   ],
   "screenings": [
-    {
-      "theater": "academy-museum",
-      "title": "The Phantom of the Opera",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "14:30",
-      "format": null,
-      "series": "Film Screening: Matinee",
-      "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "fX3HuPZ5q5g"
-    },
-    {
-      "theater": "fathom-18736",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "19:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAQZZ&date=2026-12-21+19:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "Cinematic Void Presents SANTO CONTRA LA HIJA DE FRANKENSTEIN",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "19:00",
-      "format": "35mm",
-      "series": "Cinematic Void",
-      "url": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-la-hija-de-frankenstein-12-21-2026/"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "Pelechian Project",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "19:30",
-      "format": null,
-      "series": "Film Screening",
-      "url": "https://www.academymuseum.org/en/calendar"
-    },
-    {
-      "theater": "aero",
-      "title": "IT'S A WONDERFUL LIFE",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "19:30",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-21-2026/",
-      "youtube_trailer_id": "iLR3gZrU2Xo"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-21-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "TANGERINE",
-      "year": null,
-      "date": "2026-12-21",
-      "time": "22:00",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/tangerine-12-21-2026/",
-      "youtube_trailer_id": "aA6r2jbzEMI"
-    },
-    {
-      "theater": "fathom-17364",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "09:10",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAAWX&date=2026-12-22+09:10:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "fathom-17364",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "16:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAAWX&date=2026-12-22+16:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "fathom-18736",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "16:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAQZZ&date=2026-12-22+16:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "COMFORT AND JOY",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "19:00",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/comfort-and-joy-12-22-2026/"
-    },
-    {
-      "theater": "aero",
-      "title": "EYES WIDE SHUT",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/eyes-wide-shut-12-22-2026/",
-      "youtube_trailer_id": "qku0sbMkFZo"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "Tangerine",
-      "year": 2015,
-      "date": "2026-12-22",
-      "time": "19:30",
-      "format": "35mm",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472198/",
-      "youtube_trailer_id": "aA6r2jbzEMI"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-22-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "THE DAY OF THE BEAST",
-      "year": null,
-      "date": "2026-12-22",
-      "time": "22:00",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/day-of-the-beast-12-22-2026/",
-      "youtube_trailer_id": "hLdHqtURuzA"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "The Phantom of the Opera",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "14:30",
-      "format": null,
-      "series": "Film Screening: Matinee",
-      "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "fX3HuPZ5q5g"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "CAROL",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "16:00",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/carol-12-20-2026/",
-      "youtube_trailer_id": "Y6ekAV16RIs"
-    },
-    {
-      "theater": "fathom-17364",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "16:05",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAAWX&date=2026-12-23+16:05:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "egyptian",
-      "title": "DIE HARD in 70mm",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:00",
-      "format": "70mm",
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-23-2026/"
-    },
-    {
-      "theater": "fathom-17327",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAEDS&date=2026-12-23+19:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "fathom-18736",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAQZZ&date=2026-12-23+19:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "TANGERINE",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/tangerine-12-23-2026/",
-      "youtube_trailer_id": "aA6r2jbzEMI"
-    },
-    {
-      "theater": "aero",
-      "title": "IT'S A WONDERFUL LIFE",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:30",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-23-2026/",
-      "youtube_trailer_id": "iLR3gZrU2Xo"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "Elf",
-      "year": 2003,
-      "date": "2026-12-23",
-      "time": "19:30",
-      "format": "dcp",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472199/",
-      "youtube_trailer_id": "14o38xfHlXc"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "TOKYO GODFATHERS",
-      "year": null,
-      "date": "2026-12-23",
-      "time": "22:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/tokyo-godfathers-12-23-2026/",
-      "youtube_trailer_id": "abN9w3C46Aw"
-    },
-    {
-      "theater": "fathom-17364",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "09:15",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAAWX&date=2026-12-24+09:15:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "egyptian",
-      "title": "DIE HARD in 70mm",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "14:00",
-      "format": "70mm",
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-24-2026/"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "Die Hard",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "14:00",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-24-die-hard/",
-      "youtube_trailer_id": "4Wi28Vsi_ZU"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "The Phantom of the Opera",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "14:30",
-      "format": null,
-      "series": "Film Screening: Matinee",
-      "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "fX3HuPZ5q5g"
-    },
-    {
-      "theater": "fathom-17327",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "16:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAEDS&date=2026-12-24+16:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "fathom-18736",
-      "title": "It’s A Wonderful Life 80th Anniversary",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "16:00",
-      "format": null,
-      "series": "Fathom’s Big Screen Classics",
-      "url": "http://www.fandango.com/redirect.aspx?mid=244296&a=13191&wssaffid=13191&tid=AAQZZ&date=2026-12-24+16:00:00&cmp=ST_Fathom:It's-A-Wonderful-Life-80th-Anniversary_nat_"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "HOME ALONE",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "16:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/home-alone-12-24-2026/",
-      "youtube_trailer_id": "dzdpqRGA1qc"
-    },
-    {
-      "theater": "egyptian",
-      "title": "IT'S A WONDERFUL LIFE",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-24-2026-egyptian-7pm/",
-      "youtube_trailer_id": "iLR3gZrU2Xo"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "BATMAN RETURNS",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/batman-returns-12-24-2026/",
-      "youtube_trailer_id": "TlbtLfWvFbo"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-24-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "aero",
-      "title": "ELF",
-      "year": null,
-      "date": "2026-12-24",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/elf-12-24-2026/",
-      "youtube_trailer_id": "14o38xfHlXc"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "Duck Soup",
-      "year": null,
-      "date": "2026-12-25",
-      "time": "14:00",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/",
-      "youtube_trailer_id": "MSMTkUYyKYU"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Cocoanuts",
-      "year": null,
-      "date": "2026-12-25",
-      "time": "15:40",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/",
-      "youtube_trailer_id": "VPVNvoJcS8k"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-25",
-      "time": "19:30",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-25-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "vista",
-      "title": "Meet Me in St. Louis",
-      "year": 1944,
-      "date": "2026-12-26",
-      "time": "10:00",
-      "format": "35mm",
-      "series": "Matinee",
-      "url": "https://ticketing.uswest.veezi.com/purchase/4395?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "youtube_trailer_id": "dLNa7mp0wWo"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "BREWSTER MCCLOUD",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "13:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/brewster-mccloud-12-26-2026/",
-      "youtube_trailer_id": "Y0kp4QfNlF8"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "Luca in 3D",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "14:00",
-      "format": null,
-      "series": "Film Screening: Matinee",
-      "url": "https://www.academymuseum.org/en/calendar"
-    },
-    {
-      "theater": "aero",
-      "title": "\"The Monk and the Fish\" / PAPER MOON",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "14:00",
-      "format": null,
-      "series": "Lord & Miller Present Unlikely Friendships",
-      "url": "https://www.americancinematheque.com/now-showing/paper-moon-12-26-2026/"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "Gremlins 2: The New Batch",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "14:00",
-      "format": null,
-      "series": "Kiddie Matinee",
-      "url": "https://thenewbev.com/program/december-26-gremlins-2-family-matinee/",
-      "youtube_trailer_id": "Aamzs_Wn91U"
-    },
-    {
-      "theater": "egyptian",
-      "title": "BEAUTY AND THE BEAST",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "15:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/beauty-and-the-beast-12-26-2026/",
-      "youtube_trailer_id": "UUVpyeS_fVw"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "DOUBLE INDEMNITY",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "16:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/double-indemnity-12-26-2026/",
-      "youtube_trailer_id": "9oxVkwB05rU"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "THE DEPARTED",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "18:30",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/the-departed-12-26-2026/",
-      "youtube_trailer_id": "r-MiSNsCdQ4"
-    },
-    {
-      "theater": "egyptian",
-      "title": "BATMAN: MASK OF THE PHANTASM",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/batman-mask-of-the-phantasm-12-26-2026/",
-      "youtube_trailer_id": "imtYrQEZ4H8"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-26-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "Prometheus in 3D",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "19:30",
-      "format": null,
-      "series": "Film Screening",
-      "url": "https://www.academymuseum.org/en/calendar"
-    },
-    {
-      "theater": "aero",
-      "title": "PUNCH-DRUNK LOVE",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "19:30",
-      "format": null,
-      "series": "American Cinematheque Holidays 2026",
-      "url": "https://www.americancinematheque.com/now-showing/punch-drunk-love-12-26-2026/",
-      "youtube_trailer_id": "9pG2nfxoUcs"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "THE CRAFT",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "22:00",
-      "format": null,
-      "series": "Title Design By:",
-      "url": "https://www.americancinematheque.com/now-showing/the-craft-12-26-2026/",
-      "youtube_trailer_id": "SxEqB--5ToI"
-    },
-    {
-      "theater": "vista",
-      "title": "The Girl with the Dragon Tattoo",
-      "year": 2011,
-      "date": "2026-12-26",
-      "time": "23:00",
-      "format": "35mm",
-      "series": "Late Show",
-      "url": "https://ticketing.uswest.veezi.com/purchase/4390?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "youtube_trailer_id": "svucpVzRBD4"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Thing",
-      "year": null,
-      "date": "2026-12-26",
-      "time": "23:59",
-      "format": null,
-      "series": "Midnight",
-      "url": "https://thenewbev.com/program/december-26-the-thing-midnight-show/",
-      "youtube_trailer_id": "ySvzHdtCiWE"
-    },
-    {
-      "theater": "vista",
-      "title": "Meet Me in St. Louis",
-      "year": 1944,
-      "date": "2026-12-27",
-      "time": "10:00",
-      "format": "35mm",
-      "series": "Matinee",
-      "url": "https://ticketing.uswest.veezi.com/purchase/4396?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "youtube_trailer_id": "dLNa7mp0wWo"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "STARS IN MY CROWN",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "13:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/stars-in-my-crown-12-27-2026/",
-      "youtube_trailer_id": "L-J8OHUB7dI"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "The Adventures of Tintin in 3D",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "format": null,
-      "series": "Film Screening: Matinee",
-      "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "LTnCE_SaU38"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "Gremlins 2: The New Batch",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "format": null,
-      "series": "Kiddie Matinee",
-      "url": "https://thenewbev.com/program/december-27-gremlins-2-family-matinee/",
-      "youtube_trailer_id": "Aamzs_Wn91U"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "The Grand Budapest Hotel",
-      "year": 2014,
-      "date": "2026-12-27",
-      "time": "15:00",
-      "format": "dcp",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472245/",
-      "youtube_trailer_id": "G1jG8HUY4zI"
-    },
-    {
-      "theater": "egyptian",
-      "title": "FAT CITY",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "15:00",
-      "format": null,
-      "series": "Starring Stacy Keach",
-      "url": "https://www.americancinematheque.com/now-showing/fat-city-12-27-2026/",
-      "youtube_trailer_id": "sVXhoiS0BPA"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "THE DEPARTED",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "15:30",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/the-departed-12-27-2026/",
-      "youtube_trailer_id": "r-MiSNsCdQ4"
-    },
-    {
-      "theater": "aero",
-      "title": "BACK TO THE FUTURE",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "16:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/back-to-the-future-12-27-2026/",
-      "youtube_trailer_id": "ez6WQ7IX72U"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "The Social Network",
-      "year": 2010,
-      "date": "2026-12-27",
-      "time": "17:30",
-      "format": "35mm",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472246/",
-      "youtube_trailer_id": "rBCNU0XT9GY"
-    },
-    {
-      "theater": "new-beverly",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "18:30",
-      "format": null,
-      "series": null,
-      "url": "https://thenewbev.com/program/december-27-the-further-mis-adventures-of-cliff-booth/",
-      "youtube_trailer_id": "fJH-wfSXnWg"
-    },
-    {
-      "theater": "egyptian",
-      "title": "UNCUT GEMS",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/uncut-gems-12-27-2026/",
-      "youtube_trailer_id": "sXga1Oy0iRk"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "FROM BEYOND",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "19:00",
-      "format": null,
-      "series": null,
-      "url": "https://www.americancinematheque.com/now-showing/from-beyond-12-27-2026/",
-      "youtube_trailer_id": "1g6zAkYiCOU"
-    },
-    {
-      "theater": "academy-museum",
-      "title": "Dawn of the Planet of the Apes in 3D",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "19:30",
-      "format": null,
-      "series": "Film Screening",
-      "url": "https://www.academymuseum.org/en/calendar"
-    },
-    {
-      "theater": "aero",
-      "title": "THE FUGITIVE",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "19:30",
-      "format": null,
-      "series": "Title Design By:",
-      "url": "https://www.americancinematheque.com/now-showing/the-fugitive-12-27-2026/",
-      "youtube_trailer_id": "OlYsVq6FpuU"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "Chungking Express",
-      "year": 1994,
-      "date": "2026-12-27",
-      "time": "20:15",
-      "format": "dcp",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472250/",
-      "youtube_trailer_id": "P9Mxf_6pVA0"
-    },
-    {
-      "theater": "los-feliz-theatre",
-      "title": "\"The Critic\" / FRANK",
-      "year": null,
-      "date": "2026-12-27",
-      "time": "22:00",
-      "format": null,
-      "series": "Lord & Miller Present Unlikely Friendships",
-      "url": "https://www.americancinematheque.com/now-showing/frank-12-27-2026/"
-    },
     {
       "theater": "academy-museum",
       "title": "The Pirates! Band of Misfits in 3D",
@@ -917,17 +182,6 @@
       "format": null,
       "series": "Film Screening",
       "url": "https://www.academymuseum.org/en/calendar"
-    },
-    {
-      "theater": "brain-dead",
-      "title": "Zodiac",
-      "year": 2007,
-      "date": "2026-12-28",
-      "time": "19:30",
-      "format": "dcp",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1472260/",
-      "youtube_trailer_id": "yNncHPl1UXg"
     },
     {
       "theater": "new-beverly",
@@ -1026,6 +280,16 @@
       "url": "https://www.academymuseum.org/en/calendar"
     },
     {
+      "theater": "aero",
+      "title": "2001: A SPACE ODYSSEY in 70mm",
+      "year": null,
+      "date": "2026-12-30",
+      "time": "19:30",
+      "format": "70mm",
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/"
+    },
+    {
       "theater": "brain-dead",
       "title": "Fight Club",
       "year": 1999,
@@ -1065,7 +329,7 @@
       "date": "2026-12-31",
       "time": "13:00",
       "format": null,
-      "series": null,
+      "series": "Day and Date",
       "url": "https://www.americancinematheque.com/now-showing/the-apartment-12-31-2026/",
       "youtube_trailer_id": "ekDkUUPSWuY"
     },
@@ -1086,7 +350,7 @@
       "date": "2026-12-31",
       "time": "16:00",
       "format": null,
-      "series": null,
+      "series": "Day and Date",
       "url": "https://www.americancinematheque.com/now-showing/200-cigarettes-12-31-2026/"
     },
     {
@@ -1107,7 +371,7 @@
       "date": "2026-12-31",
       "time": "19:30",
       "format": "70mm",
-      "series": null,
+      "series": "Day and Date",
       "url": "https://www.americancinematheque.com/now-showing/boogie-nights-in-70mm-12-31-2026/"
     },
     {
@@ -1151,7 +415,7 @@
       "format": null,
       "series": null,
       "url": "https://www.americancinematheque.com/now-showing/moonstruck-01-01-2027/",
-      "youtube_trailer_id": "MN3sPq9RJKM"
+      "youtube_trailer_id": "GMN48paEZSw"
     },
     {
       "theater": "los-feliz-theatre",
@@ -1160,7 +424,7 @@
       "date": "2027-01-01",
       "time": "16:00",
       "format": null,
-      "series": null,
+      "series": "Day and Date",
       "url": "https://www.americancinematheque.com/now-showing/bridget-joness-diary-01-01-2027/",
       "youtube_trailer_id": "xjlKnDWZYzc"
     },
@@ -1204,7 +468,7 @@
       "date": "2027-01-01",
       "time": "19:30",
       "format": "70mm",
-      "series": null,
+      "series": "Day and Date",
       "url": "https://www.americancinematheque.com/now-showing/phantom-thread-in-70mm-01-01-2027/"
     },
     {
@@ -1241,6 +505,17 @@
       "youtube_trailer_id": "dyz9XeQwggQ"
     },
     {
+      "theater": "egyptian",
+      "title": "THE INSIDER",
+      "year": null,
+      "date": "2027-01-02",
+      "time": "10:00",
+      "format": null,
+      "series": "Early Risers Movie Club",
+      "url": "https://www.americancinematheque.com/now-showing/the-insider-01-02-2027/",
+      "youtube_trailer_id": "P-_ZdJxgwcU"
+    },
+    {
       "theater": "vista",
       "title": "The Flying Deuces",
       "year": 1939,
@@ -1263,6 +538,17 @@
       "youtube_trailer_id": "Pz49Ml_rB34"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "FAT CITY",
+      "year": null,
+      "date": "2027-01-02",
+      "time": "13:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/fat-city-01-02-2027/",
+      "youtube_trailer_id": "sVXhoiS0BPA"
+    },
+    {
       "theater": "brain-dead",
       "title": "The SpongeBob SquarePants Movie",
       "year": 2004,
@@ -1280,7 +566,7 @@
       "date": "2027-01-02",
       "time": "15:00",
       "format": null,
-      "series": null,
+      "series": "Title Design By:",
       "url": "https://www.americancinematheque.com/now-showing/last-year-at-marienbad-01-02-2027/",
       "youtube_trailer_id": "p3Tvl1Fuxt8"
     },
@@ -1304,7 +590,7 @@
       "format": null,
       "series": null,
       "url": "https://www.americancinematheque.com/now-showing/the-kid-01-02-2027/",
-      "youtube_trailer_id": "R1ECMLrwDYQ"
+      "youtube_trailer_id": "XY8amUImEu0"
     },
     {
       "theater": "egyptian",
@@ -1338,6 +624,17 @@
       "url": "https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-01-02-2027/"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "CHRONOVISOR",
+      "year": null,
+      "date": "2027-01-02",
+      "time": "19:00",
+      "format": null,
+      "series": "Jack Auen and Kevin Walker's CHRONOVISOR Limited Engagement",
+      "url": "https://www.americancinematheque.com/now-showing/chronovisor-01-02-2027/",
+      "youtube_trailer_id": "9fEpUHdhUwM"
+    },
+    {
       "theater": "academy-museum",
       "title": "The Apartment",
       "year": null,
@@ -1358,6 +655,17 @@
       "series": null,
       "url": "https://studios.wearebraindead.com/purchase/1515619/",
       "youtube_trailer_id": "O2ygfn-WqF8"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "THE FOG",
+      "year": null,
+      "date": "2027-01-02",
+      "time": "22:00",
+      "format": null,
+      "series": "You Can't See Everything",
+      "url": "https://www.americancinematheque.com/now-showing/the-fog-01-02-2027/",
+      "youtube_trailer_id": "XU-47N87G9M"
     },
     {
       "theater": "vista",
@@ -1388,7 +696,7 @@
       "date": "2027-01-03",
       "time": "13:00",
       "format": null,
-      "series": null,
+      "series": "Sunday Print Edition",
       "url": "https://www.americancinematheque.com/now-showing/throne-of-blood-01-03-2027/",
       "youtube_trailer_id": "oa0CcrHB4rc"
     },
@@ -1415,6 +723,17 @@
       "youtube_trailer_id": "ULldW6fU7Vw"
     },
     {
+      "theater": "aero",
+      "title": "A STREETCAR NAMED DESIRE",
+      "year": null,
+      "date": "2027-01-03",
+      "time": "14:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/a-streetcar-named-desire-01-03-2027/",
+      "youtube_trailer_id": "U3CXLHLFvyM"
+    },
+    {
       "theater": "egyptian",
       "title": "MYSTIC RIVER",
       "year": null,
@@ -1424,6 +743,17 @@
       "series": "Transcendental Appointments",
       "url": "https://www.americancinematheque.com/now-showing/mystic-river-01-03-2027/",
       "youtube_trailer_id": "W7NktJhrRYQ"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "IS GOD IS",
+      "year": null,
+      "date": "2027-01-03",
+      "time": "16:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/is-god-is-01-03-2027/",
+      "youtube_trailer_id": "pgtdkuNFoKk"
     },
     {
       "theater": "brain-dead",
@@ -1458,6 +788,17 @@
       "youtube_trailer_id": "q-RBA0xoaWU"
     },
     {
+      "theater": "aero",
+      "title": "THE RIGHT STUFF",
+      "year": null,
+      "date": "2027-01-03",
+      "time": "19:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/the-right-stuff-01-03-2027/",
+      "youtube_trailer_id": "G6dFmkvEKGE"
+    },
+    {
       "theater": "los-feliz-theatre",
       "title": "THE BANISHMENT",
       "year": null,
@@ -1488,7 +829,7 @@
       "format": null,
       "series": "Andrey Zvyagintsev: An American Cinematheque Retrospective",
       "url": "https://www.americancinematheque.com/now-showing/elena-01-03-2027/",
-      "youtube_trailer_id": "QKixl0vHSWQ"
+      "youtube_trailer_id": "drDu9Ta1JWc"
     },
     {
       "theater": "academy-museum",
@@ -1533,6 +874,17 @@
     },
     {
       "theater": "los-feliz-theatre",
+      "title": "THE MIST",
+      "year": null,
+      "date": "2027-01-04",
+      "time": "22:00",
+      "format": null,
+      "series": "You Can't See Everything",
+      "url": "https://www.americancinematheque.com/now-showing/the-mist-01-04-2027/",
+      "youtube_trailer_id": "E-NF55EZ5tw"
+    },
+    {
+      "theater": "los-feliz-theatre",
       "title": "REHEARSALS FOR A REVOLUTION",
       "year": null,
       "date": "2027-01-05",
@@ -1543,6 +895,49 @@
       "youtube_trailer_id": "oWofWD4gdbE"
     },
     {
+      "theater": "aero",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": null,
+      "date": "2027-01-05",
+      "time": "19:30",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/the-further-mis-adventures-of-cliff-booth-01-05-2027/",
+      "youtube_trailer_id": "fJH-wfSXnWg"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "CHRONOVISOR",
+      "year": null,
+      "date": "2027-01-05",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/chronovisor-01-05-2027/",
+      "youtube_trailer_id": "9fEpUHdhUwM"
+    },
+    {
+      "theater": "aero",
+      "title": "SPIDER-MAN: BRAND NEW DAY",
+      "year": null,
+      "date": "2027-01-06",
+      "time": "19:30",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/spider-man-brand-new-day-01-06-2027/",
+      "youtube_trailer_id": "P3uI5sLosKU"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "\"One Last Order\" / THE BEND IN THE RIVER",
+      "year": null,
+      "date": "2027-01-07",
+      "time": "18:30",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/one-last-order-the-bend-in-the-river-01-07-2027/"
+    },
+    {
       "theater": "brain-dead",
       "title": "O.V.A. Night – Vol. V",
       "year": null,
@@ -1551,6 +946,28 @@
       "format": null,
       "series": null,
       "url": "https://studios.wearebraindead.com/purchase/1518794/"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "CHRONOVISOR",
+      "year": null,
+      "date": "2027-01-08",
+      "time": "16:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/chronovisor-01-08-2027/",
+      "youtube_trailer_id": "9fEpUHdhUwM"
+    },
+    {
+      "theater": "aero",
+      "title": "THE INVITE",
+      "year": null,
+      "date": "2027-01-08",
+      "time": "19:00",
+      "format": null,
+      "series": "You're Invited: Inspirations on Film with Olivia Wilde",
+      "url": "https://www.americancinematheque.com/now-showing/the-invite-01-08-2027/",
+      "youtube_trailer_id": "nelkiuezJxg"
     },
     {
       "theater": "brain-dead",
@@ -1574,6 +991,17 @@
       "url": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-tenebrae-deep-red-01-08-2027/"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "TENDER LOVING CARE",
+      "year": null,
+      "date": "2027-01-08",
+      "time": "19:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/tender-loving-care-01-08-2027/",
+      "youtube_trailer_id": "t-yPlxz2i3Y"
+    },
+    {
       "theater": "brain-dead",
       "title": "Army of Darkness",
       "year": 1992,
@@ -1585,6 +1013,17 @@
       "youtube_trailer_id": "UHZQEtG8xYo"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "SKINAMARINK",
+      "year": null,
+      "date": "2027-01-08",
+      "time": "22:00",
+      "format": null,
+      "series": "You Can't See Everything",
+      "url": "https://www.americancinematheque.com/now-showing/skinamarink-01-08-2027/",
+      "youtube_trailer_id": "APQqilSTxz0"
+    },
+    {
       "theater": "vista",
       "title": "Fantastic Planet",
       "year": 1973,
@@ -1594,6 +1033,17 @@
       "series": "Midnight",
       "url": "https://ticketing.uswest.veezi.com/purchase/4497?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "youtube_trailer_id": "LE3AaxGKaEg"
+    },
+    {
+      "theater": "egyptian",
+      "title": "BIGGER THAN LIFE",
+      "year": null,
+      "date": "2027-01-09",
+      "time": "10:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/bigger-than-life-01-09-2027/",
+      "youtube_trailer_id": "5NvuvQ6pQIQ"
     },
     {
       "theater": "vista",
@@ -1647,7 +1097,17 @@
       "format": null,
       "series": null,
       "url": "https://www.americancinematheque.com/now-showing/the-only-living-pickpocket-in-new-york-01-09-2027/",
-      "youtube_trailer_id": "Q2Yl1GxxjgE"
+      "youtube_trailer_id": "iXA7BmrBBxs"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "THE INVITE in 35mm / WHO'S AFRAID OF VIRGINIA WOOLF?",
+      "year": null,
+      "date": "2027-01-09",
+      "time": "18:00",
+      "format": "35mm",
+      "series": "You're Invited: Inspirations on Film with Olivia Wilde",
+      "url": "https://www.americancinematheque.com/now-showing/the-invite-in-35mm-whos-afraid-of-virginia-woolf-01-09-2027/"
     },
     {
       "theater": "brain-dead",
@@ -1694,6 +1154,16 @@
       "youtube_trailer_id": "NOrgDbldcA4"
     },
     {
+      "theater": "aero",
+      "title": "WILDWOOD / THE BLACK STALLION",
+      "year": null,
+      "date": "2027-01-10",
+      "time": "12:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/wildwood-the-black-stallion-01-10-2027/"
+    },
+    {
       "theater": "brain-dead",
       "title": "The Spirit of the Beehive",
       "year": 1973,
@@ -1703,6 +1173,17 @@
       "series": null,
       "url": "https://studios.wearebraindead.com/purchase/1500118/",
       "youtube_trailer_id": "aqvpMJNlqxE"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "BOB & CAROL & TED & ALICE",
+      "year": null,
+      "date": "2027-01-10",
+      "time": "16:00",
+      "format": null,
+      "series": "You're Invited: Inspirations on Film with Olivia Wilde",
+      "url": "https://www.americancinematheque.com/now-showing/bob-carol-ted-alice-01-10-2027/",
+      "youtube_trailer_id": "4LfRyUPgp-c"
     },
     {
       "theater": "brain-dead",
@@ -1780,6 +1261,17 @@
       "youtube_trailer_id": "XSGTgwGsP1U"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "PITCH BLACK",
+      "year": null,
+      "date": "2027-01-11",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/pitch-black-01-11-2027/",
+      "youtube_trailer_id": "mEJ8e8S4hOw"
+    },
+    {
       "theater": "brain-dead",
       "title": "John McEnroe: In the Realm of Perfection",
       "year": 2018,
@@ -1789,6 +1281,16 @@
       "series": null,
       "url": "https://studios.wearebraindead.com/purchase/1517566/",
       "youtube_trailer_id": "O_mOBXFtub0"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "Netflix Documentary Short Films Program",
+      "year": null,
+      "date": "2027-01-12",
+      "time": "19:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/netflix-documentary-short-films-program-01-12-2027/"
     },
     {
       "theater": "brain-dead",
@@ -1856,6 +1358,17 @@
       "youtube_trailer_id": "OX77m1HhcGo"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "THE DESCENT",
+      "year": null,
+      "date": "2027-01-14",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/the-descent-01-14-2027/",
+      "youtube_trailer_id": "_onLUDusszw"
+    },
+    {
       "theater": "academy-museum",
       "title": "The Cabinet of Dr. Caligari",
       "year": null,
@@ -1909,6 +1422,17 @@
       "youtube_trailer_id": "_-Ey6mjaARA"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "NATIONAL TREASURE",
+      "year": null,
+      "date": "2027-01-15",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/national-treasure-01-15-2027/",
+      "youtube_trailer_id": "I0u9-5lPP4Q"
+    },
+    {
       "theater": "vista",
       "title": "Monty Python’s The Meaning of Life",
       "year": 1983,
@@ -1918,6 +1442,17 @@
       "series": "Midnight",
       "url": "https://ticketing.uswest.veezi.com/purchase/4501?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "youtube_trailer_id": "wMJ24QwHdCY"
+    },
+    {
+      "theater": "egyptian",
+      "title": "WINGS OF DESIRE",
+      "year": null,
+      "date": "2027-01-16",
+      "time": "10:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/wings-of-desire-01-16-2027/",
+      "youtube_trailer_id": "0iAzYofuItM"
     },
     {
       "theater": "vista",
@@ -2094,6 +1629,17 @@
       "youtube_trailer_id": "x7UsBmavjsE"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "THE NATURAL",
+      "year": null,
+      "date": "2027-01-17",
+      "time": "16:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/the-natural-01-17-2027/",
+      "youtube_trailer_id": "ihRtZcxghIE"
+    },
+    {
       "theater": "brain-dead",
       "title": "Something Wild",
       "year": 1986,
@@ -2157,6 +1703,27 @@
       "series": "Film Screening",
       "url": "https://www.academymuseum.org/en/calendar",
       "youtube_trailer_id": "Fwb8euJ-Evk"
+    },
+    {
+      "theater": "brain-dead",
+      "title": "It Couldn’t Happen Here + Battleship Potemkin",
+      "year": 1988,
+      "date": "2027-01-18",
+      "time": "19:30",
+      "format": null,
+      "series": null,
+      "url": "https://studios.wearebraindead.com/purchase/1500210/"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "LIGHTS OUT",
+      "year": null,
+      "date": "2027-01-18",
+      "time": "22:00",
+      "format": null,
+      "series": "You Can't See Everything",
+      "url": "https://www.americancinematheque.com/now-showing/lights-out-01-18-2027/",
+      "youtube_trailer_id": "H_nTMprod00"
     },
     {
       "theater": "los-feliz-theatre",
@@ -2224,6 +1791,17 @@
       "youtube_trailer_id": "6E6jggkbkaA"
     },
     {
+      "theater": "los-feliz-theatre",
+      "title": "OPEN WATER",
+      "year": null,
+      "date": "2027-01-20",
+      "time": "22:00",
+      "format": null,
+      "series": "You Can't See Everything",
+      "url": "https://www.americancinematheque.com/now-showing/open-water-01-20-2027/",
+      "youtube_trailer_id": "Z9q1qJi1nMs"
+    },
+    {
       "theater": "academy-museum",
       "title": "The Plague of the Zombies",
       "year": null,
@@ -2285,7 +1863,7 @@
       "date": "2027-01-22",
       "time": "19:00",
       "format": null,
-      "series": null,
+      "series": "Cinematic Void",
       "url": "https://www.americancinematheque.com/now-showing/dressed-to-kill-i-know-who-killed-me-01-22-2027/"
     },
     {
@@ -2320,6 +1898,17 @@
       "series": "Late Show",
       "url": "https://ticketing.uswest.veezi.com/purchase/4505?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "youtube_trailer_id": "r_B6fLIdhgo"
+    },
+    {
+      "theater": "egyptian",
+      "title": "GOLDFINGER",
+      "year": null,
+      "date": "2027-01-23",
+      "time": "10:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/goldfinger-01-23-2027/",
+      "youtube_trailer_id": "xI4vbUvezLU"
     },
     {
       "theater": "vista",
@@ -2426,7 +2015,7 @@
       "date": "2027-01-23",
       "time": "22:00",
       "format": null,
-      "series": null,
+      "series": "Title Design By:",
       "url": "https://www.americancinematheque.com/now-showing/the-champagne-murders-01-23-2027/",
       "youtube_trailer_id": "yayvzHREFb4"
     },
@@ -2451,6 +2040,16 @@
       "series": "Matinee",
       "url": "https://ticketing.uswest.veezi.com/purchase/4508?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "youtube_trailer_id": "BsIaOss2olo"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "Jim Branscome Presents WHILE THE CITY SLEEPS",
+      "year": null,
+      "date": "2027-01-24",
+      "time": "13:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/while-the-city-sleeps-01-24-2027/"
     },
     {
       "theater": "academy-museum",
@@ -2538,17 +2137,6 @@
       "url": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-the-eyes-of-laura-mars-01-25-2027/"
     },
     {
-      "theater": "brain-dead",
-      "title": "Mallrats",
-      "year": 1995,
-      "date": "2027-01-25",
-      "time": "19:30",
-      "format": "35mm",
-      "series": null,
-      "url": "https://studios.wearebraindead.com/purchase/1500260/",
-      "youtube_trailer_id": "XpshU8YDYjw"
-    },
-    {
       "theater": "los-feliz-theatre",
       "title": "THE IPCRESS FILE",
       "year": null,
@@ -2569,6 +2157,17 @@
       "series": null,
       "url": "https://studios.wearebraindead.com/purchase/1515715/",
       "youtube_trailer_id": "v0rvoOZt5sI"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "IT FOLLOWS",
+      "year": null,
+      "date": "2027-01-26",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/it-follows-01-26-2027/",
+      "youtube_trailer_id": "zoNa1WH3GR8"
     },
     {
       "theater": "academy-museum",
@@ -2727,6 +2326,17 @@
       "format": "70mm",
       "series": null,
       "url": "https://ticketing.uswest.veezi.com/purchase/4509?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
+    },
+    {
+      "theater": "egyptian",
+      "title": "WHAT’S UP, DOC?",
+      "year": null,
+      "date": "2027-01-30",
+      "time": "10:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/whats-up-doc-01-30-2027/",
+      "youtube_trailer_id": "xpThOyG1EVI"
     },
     {
       "theater": "vista",
@@ -2952,7 +2562,7 @@
       "format": null,
       "series": "Film Screening: Matinee",
       "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "CReiffsq5Bk"
+      "youtube_trailer_id": "bjsQOohEJFA"
     },
     {
       "theater": "vista",
@@ -3003,7 +2613,7 @@
       "format": null,
       "series": "Film Screening: Matinee",
       "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "CReiffsq5Bk"
+      "youtube_trailer_id": "bjsQOohEJFA"
     },
     {
       "theater": "vista",
@@ -3087,7 +2697,7 @@
       "format": null,
       "series": "Film Screening: Matinee",
       "url": "https://www.academymuseum.org/en/calendar",
-      "youtube_trailer_id": "CReiffsq5Bk"
+      "youtube_trailer_id": "bjsQOohEJFA"
     },
     {
       "theater": "vista",
@@ -3119,6 +2729,17 @@
       "format": "70mm",
       "series": null,
       "url": "https://ticketing.uswest.veezi.com/purchase/4486?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
+    },
+    {
+      "theater": "egyptian",
+      "title": "BROADCAST NEWS",
+      "year": null,
+      "date": "2027-02-06",
+      "time": "10:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/broadcast-news-02-06-2027/",
+      "youtube_trailer_id": "WXYq-X3E7Ag"
     },
     {
       "theater": "academy-museum",
@@ -3468,6 +3089,156 @@
       "series": "Film Screening",
       "url": "https://www.academymuseum.org/en/calendar",
       "youtube_trailer_id": "AZxMBt5r7tY"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Missing Link",
+      "year": null,
+      "date": "2027-02-20",
+      "time": "11:00",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "7UalKq-DSXI"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "The Insect Woman",
+      "year": null,
+      "date": "2027-02-20",
+      "time": "14:30",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "MISS CONGENIALITY",
+      "year": null,
+      "date": "2027-02-20",
+      "time": "16:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/miss-congeniality-02-20-2027/",
+      "youtube_trailer_id": "MSXZJDuNwJE"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Sinners",
+      "year": null,
+      "date": "2027-02-21",
+      "time": "14:00",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "l2h2lC0vlX4"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "THE MAN WHO WOULD BE KING",
+      "year": null,
+      "date": "2027-02-21",
+      "time": "16:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/the-man-who-would-be-king-02-21-2027/",
+      "youtube_trailer_id": "pJA9HIPbERk"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "A Man Vanishes",
+      "year": null,
+      "date": "2027-02-21",
+      "time": "18:30",
+      "format": null,
+      "series": "Film Screening",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "xZQywgSjg84"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Dracula",
+      "year": null,
+      "date": "2027-02-22",
+      "time": "14:30",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Vengeance is Mine",
+      "year": null,
+      "date": "2027-02-22",
+      "time": "19:30",
+      "format": null,
+      "series": "Film Screening",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "5cTE_HrQb8U"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Blade Runner: The Final Cut",
+      "year": null,
+      "date": "2027-02-24",
+      "time": "19:30",
+      "format": null,
+      "series": "Film Screening",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "qoEyZoOTtss"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Dracula",
+      "year": null,
+      "date": "2027-02-25",
+      "time": "14:30",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Profound Desire of the Gods",
+      "year": null,
+      "date": "2027-02-25",
+      "time": "19:30",
+      "format": null,
+      "series": "Film Screening",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "Zu0DZztRuKM"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "Dracula",
+      "year": null,
+      "date": "2027-02-26",
+      "time": "14:30",
+      "format": null,
+      "series": "Film Screening: Matinee",
+      "url": "https://www.academymuseum.org/en/calendar"
+    },
+    {
+      "theater": "academy-museum",
+      "title": "The Ballad of Narayama",
+      "year": null,
+      "date": "2027-02-26",
+      "time": "19:30",
+      "format": null,
+      "series": "Film Screening",
+      "url": "https://www.academymuseum.org/en/calendar",
+      "youtube_trailer_id": "Lw08P2VDdgM"
+    },
+    {
+      "theater": "los-feliz-theatre",
+      "title": "DEATHTRAP",
+      "year": null,
+      "date": "2027-02-26",
+      "time": "22:00",
+      "format": null,
+      "series": null,
+      "url": "https://www.americancinematheque.com/now-showing/deathtrap-02-26-2027/",
+      "youtube_trailer_id": "8AQ2GlTw7x4"
     }
   ],
   "amc_local_titles": []

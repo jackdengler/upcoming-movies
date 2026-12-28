@@ -1,6 +1,6 @@
 {
   "month": "July 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -464,7 +464,7 @@
       "title": "Hadestown: The Musical",
       "director": "Brett Sullivan",
       "studio": "Bleecker Street Media",
-      "budget_usd": 5000000,
+      "budget_usd": 2000000,
       "release_type": "wide",
       "genre": "Drama / Fantasy / Romance",
       "cast": "Reeve Carney, Eva Noblezada, André De Shields, Patrick Page",
@@ -701,7 +701,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Documentary",
-      "cast": "Jeremy Workman, Carla Bobrowicz, Reilly Richardson, Sarah Bramwell",
+      "cast": "Jeremy Workman, Rebecca Boyer, Andrew Reiter, Alan Cohen",
       "notes": "",
       "youtube_trailer_id": "GPTWsyD_q6A"
     }

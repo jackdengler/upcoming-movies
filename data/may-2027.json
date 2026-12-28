@@ -1,6 +1,6 @@
 {
   "month": "May 2027",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -25,9 +25,9 @@
       "budget_usd": 5000000,
       "release_type": "wide",
       "genre": "Horror / Comedy",
-      "cast": "Curry Barker, Cooper Tomlinson, Aaron Paul, Bryce Dallas Howard",
-      "notes": "",
-      "youtube_trailer_id": "t6JSCKgsKec"
+      "cast": "Curry Barker, Cooper Tomlinson, Chris Reinacher, Aaron Paul",
+      "notes": "Not exactly as advertised.",
+      "youtube_trailer_id": "zNjDByVZ2LM"
     },
     {
       "tmdb_id": 1109469,

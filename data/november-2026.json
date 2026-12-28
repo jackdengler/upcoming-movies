@@ -1,6 +1,6 @@
 {
   "month": "November 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -56,19 +56,6 @@
       "youtube_trailer_id": null
     },
     {
-      "tmdb_id": 1753205,
-      "date": "2026-11-04",
-      "title": "Rammstein - Live in Mexico City",
-      "director": "Paul Dugdale",
-      "studio": "Trafalgar Releasing",
-      "budget_usd": null,
-      "release_type": "limited",
-      "genre": "Music / Documentary",
-      "cast": "Till Lindemann, Richard Kruspe, Christoph Schneider, Paul Landers",
-      "notes": "",
-      "youtube_trailer_id": null
-    },
-    {
       "tmdb_id": 1642568,
       "date": "2026-11-04",
       "title": "The Last Temptation of Becky",
@@ -115,7 +102,7 @@
       "studio": "A24",
       "budget_usd": 5000000,
       "release_type": "limited",
-      "genre": "Comedy / Drama",
+      "genre": "Drama / Comedy",
       "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva",
       "notes": "Welcome to the family.",
       "youtube_trailer_id": "guKEdb_iRXw"
@@ -176,7 +163,7 @@
       "tmdb_id": 1241052,
       "date": "2026-11-06",
       "title": "Mouse",
-      "director": "Alex Thompson, Kelly O'Sullivan",
+      "director": "Kelly O'Sullivan, Alex Thompson",
       "studio": "IFC Films",
       "budget_usd": 3000000,
       "release_type": "limited",
@@ -233,19 +220,19 @@
       "budget_usd": 15000000,
       "release_type": "wide",
       "genre": "Comedy / Crime / Thriller",
-      "cast": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo",
+      "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo",
       "notes": "Sometimes you've got to do a terrible thing for the greater good.",
       "youtube_trailer_id": "kqxuamKxRTo"
     },
     {
-      "tmdb_id": 1795555,
+      "tmdb_id": 1738187,
       "date": "2026-11-07",
       "title": "Stray Kids World Tour 'Run It' Live Viewing",
       "director": "—",
       "studio": "Trafalgar Releasing",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Music",
+      "genre": "Documentary / &middot; / Music",
       "cast": "Bang Chan, Lee Know, Seo Chang-bin, Hwang Hyun-jin",
       "notes": "",
       "youtube_trailer_id": null
@@ -327,19 +314,6 @@
       "cast": "Nicholas Hoult, Zoë Kravitz, Pete Davidson, John C. Reilly",
       "notes": "Who's robbing who?",
       "youtube_trailer_id": "MVvWKh336m4"
-    },
-    {
-      "tmdb_id": 1091227,
-      "date": "2026-11-13",
-      "title": "Hurricanna",
-      "director": "Francesca Gregorini",
-      "studio": "Magenta Light Studios",
-      "budget_usd": null,
-      "release_type": "limited",
-      "genre": "Drama",
-      "cast": "Sylvia Hoeks, Holly Hunter, Mark Duplass, Nicholas Hamilton",
-      "notes": "Everyone was watching. No one was seeing.",
-      "youtube_trailer_id": "tsDfE5toccI"
     },
     {
       "tmdb_id": 1517117,
@@ -648,7 +622,7 @@
       "studio": "Netflix",
       "budget_usd": 200000000,
       "release_type": "limited",
-      "genre": "Thriller / Crime / Comedy",
+      "genre": "Comedy / Crime",
       "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II",
       "notes": "Penniless, pitiless... principled.",
       "youtube_trailer_id": "fJH-wfSXnWg"
@@ -688,7 +662,7 @@
       "budget_usd": 90000000,
       "release_type": "wide",
       "genre": "Comedy / Romance",
-      "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo",
+      "cast": "Ben Stiller, Ariana Grande, Robert De Niro, Skyler Gisondo",
       "notes": "Every family has its traditions.",
       "youtube_trailer_id": "9CKu3WoMYCg"
     },
@@ -701,7 +675,7 @@
       "budget_usd": 7000000,
       "release_type": "limited",
       "genre": "Animation / Drama / Romance",
-      "cast": "Rio Vega, Lyna Khoudri, Paul Kircher, Birane Ba",
+      "cast": "Will Sharpe, Stephanie Hsu, Paul Kircher, Birane Ba",
       "notes": "Like a storm, grief comes in waves.",
       "youtube_trailer_id": "pzg0OkKku2M"
     },

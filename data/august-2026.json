@@ -1,6 +1,6 @@
 {
   "month": "August 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -269,7 +269,7 @@
       "title": "Six: The Musical Live!",
       "director": "Liz Clare",
       "studio": "Focus Features",
-      "budget_usd": null,
+      "budget_usd": 5000000,
       "release_type": "wide",
       "genre": "Music / History / Comedy",
       "cast": "Jarneia Richard-Noel, Millie O'Connell, Natalie Paris, Alexia McIntosh",
@@ -295,9 +295,9 @@
       "title": "The Rivals of Amziah King",
       "director": "Andrew Patterson",
       "studio": "Black Bear",
-      "budget_usd": 6000000,
+      "budget_usd": 700000,
       "release_type": "wide",
-      "genre": "Drama / Crime",
+      "genre": "Thriller / Crime / Drama",
       "cast": "Matthew McConaughey, Kurt Russell, Angelina LookingGlass, Cole Sprouse",
       "notes": "Ain’t no one all bad or all good.",
       "youtube_trailer_id": "GwSvAyaMGMo"
@@ -377,7 +377,7 @@
       "release_type": "limited",
       "genre": "Drama / History",
       "cast": "Idan Weiss, Peter Kurth, Jenovéfa Boková, Ivan Trojan",
-      "notes": "",
+      "notes": "Welcome to his world.",
       "youtube_trailer_id": "WFPrlEa294Q"
     },
     {
@@ -488,7 +488,7 @@
       "tmdb_id": 1341138,
       "date": "2026-08-21",
       "title": "Spa Weekend",
-      "director": "Jon Lucas, Scott Moore",
+      "director": "Scott Moore, Jon Lucas",
       "studio": "Black Bear",
       "budget_usd": 20000000,
       "release_type": "wide",
@@ -609,7 +609,7 @@
       "studio": "Roadside Attractions",
       "budget_usd": 3000000,
       "release_type": "wide",
-      "genre": "Horror / Comedy / Fantasy",
+      "genre": "Horror / Comedy / Fantasy / Mystery",
       "cast": "Keegan-Michael Key, Delaney Quinn, Tristan Borders, Madison Skyy Polan",
       "notes": "It's Buddy!",
       "youtube_trailer_id": "bj7LulOkqUM"

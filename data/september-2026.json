@@ -1,13 +1,13 @@
 {
   "month": "September 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
       "tmdb_id": 1101412,
       "date": "2026-09-02",
       "title": "Fall 2: Deadpoint",
-      "director": "Peter Spierig, Michael Spierig",
+      "director": "Michael Spierig, Peter Spierig",
       "studio": "Lionsgate",
       "budget_usd": 3000000,
       "release_type": "wide",
@@ -89,7 +89,7 @@
       "studio": "Grasshopper Film",
       "budget_usd": 55000,
       "release_type": "limited",
-      "genre": "Mystery / Science Fiction / Horror",
+      "genre": "Science Fiction / Mystery",
       "cast": "Anne Laure Sellier, Nicholas Tebben, Nicole Dombrowski Risser, Alex Kolodkin",
       "notes": "",
       "youtube_trailer_id": "9fEpUHdhUwM"
@@ -869,7 +869,7 @@
       "studio": "Orion Pictures",
       "budget_usd": 4000000,
       "release_type": "limited",
-      "genre": "Crime / Thriller",
+      "genre": "Crime / Thriller / Drama",
       "cast": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali",
       "notes": "To be a parent is to be at war.",
       "youtube_trailer_id": "uEcoV-ngH38"

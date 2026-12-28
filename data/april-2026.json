@@ -1,13 +1,13 @@
 {
   "month": "April 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
       "tmdb_id": 1226863,
       "date": "2026-04-01",
       "title": "The Super Mario Galaxy Movie",
-      "director": "Aaron Horvath, Michael Jelenic",
+      "director": "Michael Jelenic, Aaron Horvath",
       "studio": "Universal Pictures",
       "budget_usd": 110000000,
       "release_type": "wide",
@@ -103,7 +103,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Horror / Thriller",
-      "cast": "Brittany Allen, Eric Nelsen, Corbin Bernsen, William Sadler",
+      "cast": "Brittany Allen, Eric Nelsen, Jim Cummings, Christina Bennett Lind",
       "notes": "Fear is primal.",
       "youtube_trailer_id": "7rXJdyv5cRQ"
     },

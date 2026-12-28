@@ -1,6 +1,6 @@
 {
   "month": "February 2027",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -37,7 +37,7 @@
       "studio": "Warner Bros.",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Romance / Mystery / Horror",
+      "genre": "Romance / Mystery / Thriller",
       "cast": "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters, Julie Hagerty",
       "notes": "Trust the unknown.",
       "youtube_trailer_id": "Fso81Ypg9T4"
@@ -195,8 +195,8 @@
       "release_type": "limited",
       "genre": "Action / Thriller",
       "cast": "Jessica Alba, Tom Hopper, Angus Sampson, Elsa Pataky",
-      "notes": "",
-      "youtube_trailer_id": null
+      "notes": "They're everyone's target.",
+      "youtube_trailer_id": "VYkCfiy0hNk"
     },
     {
       "tmdb_id": 1517333,
@@ -206,7 +206,7 @@
       "studio": "Paramount Pictures",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Music / Comedy",
+      "genre": "Music / Comedy / Drama",
       "cast": "Ji-young Yoo, Sung Joon, Silia Kapsis, Eric Nam",
       "notes": "Get your act together.",
       "youtube_trailer_id": "_eco9F8FXK0"
@@ -228,12 +228,12 @@
       "tmdb_id": 1687928,
       "date": "2027-02-26",
       "title": "The Flood: End of Mankind",
-      "director": "—",
+      "director": "Timothy A. Chey",
       "studio": "Iconic Events Releasing",
       "budget_usd": 22000000,
       "release_type": "limited",
       "genre": "Thriller / Animation",
-      "cast": "Kevin Sorbo, Sam Sorbo, Amanda Schoonover, Aaron Groben",
+      "cast": "Kevin Sorbo",
       "notes": "The End of The World Did Happen",
       "youtube_trailer_id": "O-uotniHNNU"
     },

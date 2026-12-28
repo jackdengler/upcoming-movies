@@ -1,6 +1,6 @@
 {
   "month": "March 2027",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -14,7 +14,7 @@
       "genre": "Animation / Comedy / Crime / Family",
       "cast": "Mark Ruffalo, Laurence Fishburne, Enrico Casarosa, Bianca Babaşa",
       "notes": "This cat's on his last life...",
-      "youtube_trailer_id": "fq7Q-dtIZeM"
+      "youtube_trailer_id": "-RZbPgtBFeY"
     },
     {
       "tmdb_id": 1680650,
@@ -76,7 +76,7 @@
       "studio": "Universal Pictures",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Horror",
+      "genre": "Horror / Thriller",
       "cast": "Scarlett Johansson, Sasha Calle, Chiwetel Ejiofor, John Leguizamo",
       "notes": "Darkness must be hunted.",
       "youtube_trailer_id": "G13U9iQGa0g"
@@ -130,7 +130,7 @@
       "release_type": "wide",
       "genre": "Drama",
       "cast": "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas",
-      "notes": "",
+      "notes": "Wounds heal. Love lasts. We remain.",
       "youtube_trailer_id": "gNHr2-JjKRM"
     },
     {
@@ -144,7 +144,7 @@
       "genre": "Horror / Thriller",
       "cast": "John Jarratt, Ditch Davey, Laura Gordon, Stacy Clausen",
       "notes": "There will be blood.",
-      "youtube_trailer_id": null
+      "youtube_trailer_id": "d1Wt7QS3AS0"
     },
     {
       "tmdb_id": 1266643,
@@ -157,7 +157,7 @@
       "genre": "Action / Thriller",
       "cast": "Johnny Depp, Penélope Cruz, Madelyn Cline, Manu Ríos",
       "notes": "Step into the dark.",
-      "youtube_trailer_id": "v9Oo0YRp7aU"
+      "youtube_trailer_id": "bhKKR5He_Fo"
     },
     {
       "tmdb_id": 1288438,

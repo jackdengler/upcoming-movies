@@ -1,6 +1,6 @@
 {
   "month": "October 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -50,7 +50,7 @@
       "studio": "Warner Bros.",
       "budget_usd": 180000000,
       "release_type": "wide",
-      "genre": "Comedy / Drama / Science Fiction",
+      "genre": "Comedy / Drama",
       "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller",
       "notes": "A man. A plan. A meltdown.",
       "youtube_trailer_id": "job8V254NAE"
@@ -462,7 +462,7 @@
       "tmdb_id": 1742441,
       "date": "2026-10-09",
       "title": "V/H/S/Mixtape",
-      "director": "David Moreau, Renee Zhan, RZA, Ernest R. Dickerson, Flying Lotus, Tobias Forge",
+      "director": "David Moreau, Renee Zhan, RZA, Ernest Dickerson, Flying Lotus, Tobias Forge",
       "studio": "Shudder",
       "budget_usd": null,
       "release_type": "limited",
@@ -492,7 +492,7 @@
       "studio": "Orion Pictures",
       "budget_usd": 4000000,
       "release_type": "wide",
-      "genre": "Crime / Thriller",
+      "genre": "Crime / Thriller / Drama",
       "cast": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali",
       "notes": "To be a parent is to be at war.",
       "youtube_trailer_id": "uEcoV-ngH38"
@@ -713,7 +713,7 @@
       "studio": "20th Century Studios",
       "budget_usd": 60000000,
       "release_type": "wide",
-      "genre": "Thriller",
+      "genre": "Thriller / Drama / Horror",
       "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz",
       "notes": "Hold your breath.",
       "youtube_trailer_id": "1dyCLoB0-nA"
@@ -919,7 +919,7 @@
       "title": "Possible Love",
       "director": "Lee Chang-dong",
       "studio": "Netflix",
-      "budget_usd": null,
+      "budget_usd": 5700000,
       "release_type": "limited",
       "genre": "Drama",
       "cast": "Jeon Do-yeon, Sul Kyung-gu, Zo In-sung, Cho Yeo-jeong",
@@ -956,7 +956,7 @@
       "tmdb_id": 1195803,
       "date": "2026-10-23",
       "title": "Wicker",
-      "director": "Alex Huston Fischer, Eleanor Wilson",
+      "director": "Eleanor Wilson, Alex Huston Fischer",
       "studio": "Black Bear",
       "budget_usd": 10000000,
       "release_type": "wide",
@@ -973,7 +973,7 @@
       "studio": "—",
       "budget_usd": 100000000,
       "release_type": "wide",
-      "genre": "Animation / Fantasy / Adventure",
+      "genre": "Animation / Fantasy / Adventure / Family",
       "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali",
       "notes": "How far would you go for those you love?",
       "youtube_trailer_id": "bJQGtSeLPII"
@@ -1195,9 +1195,9 @@
       "budget_usd": null,
       "release_type": "wide",
       "genre": "Drama / Thriller / Crime",
-      "cast": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito",
+      "cast": "John Turturro, Giancarlo Esposito, Will Price, Tatiana Maslany",
       "notes": "",
-      "youtube_trailer_id": "Q2Yl1GxxjgE"
+      "youtube_trailer_id": "iXA7BmrBBxs"
     },
     {
       "tmdb_id": 1162823,
@@ -1208,7 +1208,7 @@
       "budget_usd": null,
       "release_type": "limited",
       "genre": "Documentary",
-      "cast": "Alex Odeh",
+      "cast": "Alex Odeh, Helena Odeh, Norma Odeh, David Sheen",
       "notes": "",
       "youtube_trailer_id": "NHt55w3k_TM"
     }

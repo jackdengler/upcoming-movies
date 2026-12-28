@@ -1,6 +1,6 @@
 {
   "month": "April 2027",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -30,7 +30,7 @@
       "youtube_trailer_id": null
     },
     {
-      "tmdb_id": null,
+      "tmdb_id": 1884286,
       "date": "2027-04-09",
       "title": "Adventures in Odyssey: The Movie",
       "director": "—",
@@ -54,6 +54,19 @@
       "cast": "Alex Wolff, Will Angus, Billy Langdon, Liam Cullagh",
       "notes": "",
       "youtube_trailer_id": null
+    },
+    {
+      "tmdb_id": 1586876,
+      "date": "2027-04-09",
+      "title": "Chiikawa the Movie: The Secret of Mermaid Island",
+      "director": "Kei Oikawa",
+      "studio": "GKIDS",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Animation / Family / Adventure / Fantasy",
+      "cast": "Haruka Aoki, Makoto Tanaka, Ari Ozawa, Yuka Iguchi",
+      "notes": "Until whenever.",
+      "youtube_trailer_id": "W_NVKr9aSTk"
     },
     {
       "tmdb_id": 1397972,
@@ -169,8 +182,8 @@
       "release_type": "wide",
       "genre": "Action / Adventure / Fantasy",
       "cast": "Benjamin Evan Ainsworth, Bo Bragason, Uli Latukefu, Dichen Lachman",
-      "notes": "",
-      "youtube_trailer_id": null
+      "notes": "Wisdom. Power. Courage.",
+      "youtube_trailer_id": "yW3DHx51x-o"
     },
     {
       "tmdb_id": 1630237,

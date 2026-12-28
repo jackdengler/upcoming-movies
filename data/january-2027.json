@@ -1,6 +1,6 @@
 {
   "month": "January 2027",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Box Office Mojo",
   "releases": [
     {
@@ -37,7 +37,7 @@
       "studio": "Vertical Entertainment",
       "budget_usd": null,
       "release_type": "wide",
-      "genre": "Horror / Mystery",
+      "genre": "Mystery / Horror / Thriller",
       "cast": "Joseph Gordon-Levitt, Phoebe Dynevor, Jena Malone, Norman Reedus",
       "notes": "Surrender completely.",
       "youtube_trailer_id": "0z9o6EP6wvw"
@@ -56,6 +56,19 @@
       "youtube_trailer_id": "kHU6xA3l_Fw"
     },
     {
+      "tmdb_id": 1091227,
+      "date": "2027-01-08",
+      "title": "Hurricanna",
+      "director": "Francesca Gregorini",
+      "studio": "Magenta Light Studios",
+      "budget_usd": null,
+      "release_type": "limited",
+      "genre": "Drama",
+      "cast": "Sylvia Hoeks, Holly Hunter, Mark Duplass, Nicholas Hamilton",
+      "notes": "Everyone was watching. No one was seeing.",
+      "youtube_trailer_id": "tsDfE5toccI"
+    },
+    {
       "tmdb_id": 1601885,
       "date": "2027-01-08",
       "title": "Light Pillar",
@@ -66,7 +79,7 @@
       "genre": "Animation / Drama / Romance",
       "cast": "Dong Chengpeng, Qing Yi",
       "notes": "",
-      "youtube_trailer_id": "vtJ1mgsXNZI"
+      "youtube_trailer_id": "ZYQfE1oCpqQ"
     },
     {
       "tmdb_id": 1287365,
@@ -79,7 +92,7 @@
       "genre": "Drama / Thriller",
       "cast": "Carrie Coon, Lily James, Bella Ramsey, Odessa Young",
       "notes": "",
-      "youtube_trailer_id": "L3FUDA_I-BQ"
+      "youtube_trailer_id": "eXcX529XiJE"
     },
     {
       "tmdb_id": 1616344,
@@ -212,19 +225,6 @@
       "youtube_trailer_id": "I46hFjWKGA4"
     },
     {
-      "tmdb_id": 1115030,
-      "date": "2027-01-22",
-      "title": "Animal Friends",
-      "director": "Peter Atencio",
-      "studio": "Sony Pictures Releasing",
-      "budget_usd": null,
-      "release_type": "wide",
-      "genre": "Comedy / Adventure / Animation",
-      "cast": "Ryan Reynolds, Jason Momoa, Aubrey Plaza, Dan Levy",
-      "notes": "You know you want to stroke it.",
-      "youtube_trailer_id": null
-    },
-    {
       "tmdb_id": 1630464,
       "date": "2027-01-22",
       "title": "Clarissa",
@@ -349,7 +349,7 @@
       "studio": "Lionsgate",
       "budget_usd": null,
       "release_type": "limited",
-      "genre": "Horror",
+      "genre": "Horror / Thriller",
       "cast": "Olivia Cooke, Isla Johnston, Alfie Allen, Penelope Wilton",
       "notes": "Pray for your sins.",
       "youtube_trailer_id": "1X66GJm6ZmQ"
@@ -377,7 +377,7 @@
       "release_type": "limited",
       "genre": "Thriller / War / Drama",
       "cast": "Devon Ross, Jack Bandeira, Pip Torrens, Anna Madeley",
-      "notes": "Desire is Her Desguise",
+      "notes": "Desire is her desguise.",
       "youtube_trailer_id": "CHf3OyB2q1I"
     }
   ]
